@@ -21,7 +21,7 @@
     "douban_id": "24751811",
     "douban_url": "https://movie.douban.com/subject/24751811/",
     "douban_score": 9.7,
-    "douban_vote_count": 44227,
+    "douban_vote_count": 44400,
     "douban_title": "剧院魅影：25周年纪念演出",
     "douban_genre": "剧情, 音乐, 歌舞",
     "douban_director": "尼克·莫里斯, Laurence Connor",
@@ -54,8 +54,8 @@
     "douban_durations": "137分钟, 160分钟(包括加演时间)",
     "weighted_score": 97.0,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.398436"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.453164"
   },
   {
     "id": 3,
@@ -79,7 +79,7 @@
     "douban_id": "1296141",
     "douban_url": "https://movie.douban.com/subject/1296141/",
     "douban_score": 9.6,
-    "douban_vote_count": 769442,
+    "douban_vote_count": 771598,
     "douban_title": "控方证人",
     "douban_genre": "剧情, 犯罪, 悬疑, 惊悚",
     "douban_director": "比利·怀尔德",
@@ -112,8 +112,8 @@
     "douban_durations": "116分钟",
     "weighted_score": 96.9,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.394849"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.447893"
   },
   {
     "id": 17,
@@ -137,7 +137,7 @@
     "douban_id": "1293182",
     "douban_url": "https://movie.douban.com/subject/1293182/",
     "douban_score": 9.4,
-    "douban_vote_count": 593243,
+    "douban_vote_count": 594474,
     "douban_title": "十二怒汉",
     "douban_genre": "剧情",
     "douban_director": "西德尼·吕美特",
@@ -170,8 +170,8 @@
     "douban_durations": "96分钟",
     "weighted_score": 96.7,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.395156"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.448317"
   },
   {
     "id": 7,
@@ -195,7 +195,7 @@
     "douban_id": "1295124",
     "douban_url": "https://movie.douban.com/subject/1295124/",
     "douban_score": 9.5,
-    "douban_vote_count": 1266187,
+    "douban_vote_count": 1267618,
     "douban_title": "辛德勒的名单",
     "douban_genre": "剧情, 历史, 战争",
     "douban_director": "史蒂文·斯皮尔伯格",
@@ -228,8 +228,8 @@
     "douban_durations": "195分钟",
     "weighted_score": 96.5,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.394946"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.448025"
   },
   {
     "id": 9,
@@ -253,7 +253,7 @@
     "douban_id": "1291561",
     "douban_url": "https://movie.douban.com/subject/1291561/",
     "douban_score": 9.4,
-    "douban_vote_count": 2582209,
+    "douban_vote_count": 2585430,
     "douban_title": "千与千寻",
     "douban_genre": "剧情, 动画, 奇幻",
     "douban_director": "宫崎骏",
@@ -286,8 +286,8 @@
     "douban_durations": "125分钟",
     "weighted_score": 96.1,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.394992"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.448087"
   },
   {
     "id": 39,
@@ -311,7 +311,7 @@
     "douban_id": "1297880",
     "douban_url": "https://movie.douban.com/subject/1297880/",
     "douban_score": 9.3,
-    "douban_vote_count": 200212,
+    "douban_vote_count": 200686,
     "douban_title": "芙蓉镇",
     "douban_genre": "剧情, 爱情",
     "douban_director": "谢晋",
@@ -344,11 +344,11 @@
     "douban_durations": "164 分钟",
     "weighted_score": 96.0,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.395627"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.448994"
   },
   {
-    "id": 24,
+    "id": 23,
     "slug": "douban-35861791",
     "rt_url": "https://www.rottentomatoes.com/m/national_theatre_live_prima_facie",
     "title": "National Theatre Live: Prima Facie",
@@ -369,7 +369,7 @@
     "douban_id": "35861791",
     "douban_url": "https://movie.douban.com/subject/35861791/",
     "douban_score": 9.5,
-    "douban_vote_count": 216219,
+    "douban_vote_count": 216504,
     "douban_title": "初步举证",
     "douban_genre": "剧情",
     "douban_director": "贾斯汀·马丁",
@@ -397,13 +397,13 @@
         "user": "Kurikaesu"
       }
     ],
-    "douban_rank": 24,
+    "douban_rank": 23,
     "douban_countries": "英国",
     "douban_durations": "109分钟",
     "weighted_score": 95.9,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.395301"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.448488"
   },
   {
     "id": 27,
@@ -427,7 +427,7 @@
     "douban_id": "1291841",
     "douban_url": "https://movie.douban.com/subject/1291841/",
     "douban_score": 9.3,
-    "douban_vote_count": 1129876,
+    "douban_vote_count": 1131677,
     "douban_title": "教父",
     "douban_genre": "剧情, 犯罪",
     "douban_director": "弗朗西斯·福特·科波拉",
@@ -460,8 +460,8 @@
     "douban_durations": "175 分钟",
     "weighted_score": 95.7,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.395384"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.448615"
   },
   {
     "id": 26,
@@ -485,7 +485,7 @@
     "douban_id": "1291858",
     "douban_url": "https://movie.douban.com/subject/1291858/",
     "douban_score": 9.3,
-    "douban_vote_count": 730384,
+    "douban_vote_count": 731369,
     "douban_title": "鬼子来了",
     "douban_genre": "剧情, 喜剧",
     "douban_director": "姜文",
@@ -518,11 +518,11 @@
     "douban_durations": "139分钟, 162分钟(戛纳电影节)",
     "weighted_score": 95.7,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.395364"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.448576"
   },
   {
-    "id": 40,
+    "id": 41,
     "slug": "douban-1294371",
     "rt_url": "https://www.rottentomatoes.com/m/modern_times",
     "title": "Modern Times",
@@ -543,7 +543,7 @@
     "douban_id": "1294371",
     "douban_url": "https://movie.douban.com/subject/1294371/",
     "douban_score": 9.3,
-    "douban_vote_count": 355414,
+    "douban_vote_count": 355935,
     "douban_title": "摩登时代",
     "douban_genre": "剧情, 喜剧, 爱情",
     "douban_director": "查理·卓别林",
@@ -571,13 +571,13 @@
         "user": "托尼·王大拿"
       }
     ],
-    "douban_rank": 40,
+    "douban_rank": 41,
     "douban_countries": "美国",
     "douban_durations": "87分钟",
     "weighted_score": 95.1,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.395645"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.449050"
   },
   {
     "id": 35,
@@ -601,7 +601,7 @@
     "douban_id": "1299131",
     "douban_url": "https://movie.douban.com/subject/1299131/",
     "douban_score": 9.3,
-    "douban_vote_count": 655493,
+    "douban_vote_count": 656688,
     "douban_title": "教父2",
     "douban_genre": "剧情, 犯罪",
     "douban_director": "弗朗西斯·福特·科波拉",
@@ -634,11 +634,11 @@
     "douban_durations": "202分钟",
     "weighted_score": 95.1,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.395554"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.448879"
   },
   {
-    "id": 28,
+    "id": 29,
     "slug": "douban-5912992",
     "rt_url": "https://www.rottentomatoes.com/m/silenced",
     "title": "Silenced",
@@ -659,7 +659,7 @@
     "douban_id": "5912992",
     "douban_url": "https://movie.douban.com/subject/5912992/",
     "douban_score": 9.3,
-    "douban_vote_count": 1050690,
+    "douban_vote_count": 1051835,
     "douban_title": "熔炉",
     "douban_genre": "剧情",
     "douban_director": "黄东赫",
@@ -687,16 +687,16 @@
         "user": "又又"
       }
     ],
-    "douban_rank": 28,
+    "douban_rank": 29,
     "douban_countries": "韩国",
     "douban_durations": "125分钟",
     "weighted_score": 95.1,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.395405"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.448675"
   },
   {
-    "id": 53,
+    "id": 52,
     "slug": "douban-35853587",
     "rt_url": "",
     "title": "进击的巨人 最终季 完结篇 前篇",
@@ -717,7 +717,7 @@
     "douban_id": "35853587",
     "douban_url": "https://movie.douban.com/subject/35853587/",
     "douban_score": 9.5,
-    "douban_vote_count": 114927,
+    "douban_vote_count": 115265,
     "douban_title": "进击的巨人 最终季 完结篇 前篇",
     "douban_genre": "剧情, 动作, 动画, 奇幻",
     "douban_director": null,
@@ -726,13 +726,13 @@
     "douban_synopsis": null,
     "douban_poster": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2883720945.jpg",
     "douban_comments": [],
-    "douban_rank": 53,
+    "douban_rank": 52,
     "douban_countries": "日本",
     "douban_durations": null,
     "weighted_score": 95.0,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.395881"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.449365"
   },
   {
     "id": 16,
@@ -756,7 +756,7 @@
     "douban_id": "1422283",
     "douban_url": "https://movie.douban.com/subject/1422283/",
     "douban_score": 9.5,
-    "douban_vote_count": 173453,
+    "douban_vote_count": 174306,
     "douban_title": "高山下的花环",
     "douban_genre": "剧情, 战争",
     "douban_director": "谢晋",
@@ -789,8 +789,8 @@
     "douban_durations": "146分钟",
     "weighted_score": 95.0,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.395135"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.448287"
   },
   {
     "id": 13,
@@ -814,7 +814,7 @@
     "douban_id": "1461403",
     "douban_url": "https://movie.douban.com/subject/1461403/",
     "douban_score": 9.5,
-    "douban_vote_count": 220858,
+    "douban_vote_count": 221602,
     "douban_title": "茶馆",
     "douban_genre": "剧情, 历史",
     "douban_director": "谢添",
@@ -847,8 +847,8 @@
     "douban_durations": "118分钟",
     "weighted_score": 95.0,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.395075"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.448203"
   },
   {
     "id": 83,
@@ -872,7 +872,7 @@
     "douban_id": "1308892",
     "douban_url": "https://movie.douban.com/subject/1308892/",
     "douban_score": 9.4,
-    "douban_vote_count": 105740,
+    "douban_vote_count": 105936,
     "douban_title": "新世纪福音战士剧场版：Air/真心为你",
     "douban_genre": "剧情, 科幻, 动画",
     "douban_director": "庵野秀明, 鹤卷和哉",
@@ -905,8 +905,8 @@
     "douban_durations": "87 分钟",
     "weighted_score": 94.9,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.396457"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.450246"
   },
   {
     "id": 1,
@@ -930,7 +930,7 @@
     "douban_id": "1292052",
     "douban_url": "https://movie.douban.com/subject/1292052/",
     "douban_score": 9.7,
-    "douban_vote_count": 3365325,
+    "douban_vote_count": 3369942,
     "douban_title": "肖申克的救赎",
     "douban_genre": "犯罪, 剧情",
     "douban_director": "弗兰克·德拉邦特",
@@ -963,8 +963,8 @@
     "douban_durations": "142分钟",
     "weighted_score": 94.9,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.394565"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.447612"
   },
   {
     "id": 129,
@@ -988,7 +988,7 @@
     "douban_id": "1291831",
     "douban_url": "https://movie.douban.com/subject/1291831/",
     "douban_score": 9.3,
-    "douban_vote_count": 91654,
+    "douban_vote_count": 91951,
     "douban_title": "灿烂人生",
     "douban_genre": "剧情, 爱情, 家庭",
     "douban_director": "马可·图利奥·吉奥达纳",
@@ -1021,8 +1021,8 @@
     "douban_durations": "366分钟",
     "weighted_score": 94.8,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.397365"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.451571"
   },
   {
     "id": 33,
@@ -1046,7 +1046,7 @@
     "douban_id": "21937452",
     "douban_url": "https://movie.douban.com/subject/21937452/",
     "douban_score": 9.3,
-    "douban_vote_count": 789756,
+    "douban_vote_count": 790795,
     "douban_title": "素媛",
     "douban_genre": "剧情",
     "douban_director": "李濬益",
@@ -1079,8 +1079,8 @@
     "douban_durations": "122分钟",
     "weighted_score": 94.7,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.395517"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.448788"
   },
   {
     "id": 34,
@@ -1104,7 +1104,7 @@
     "douban_id": "1296736",
     "douban_url": "https://movie.douban.com/subject/1296736/",
     "douban_score": 9.3,
-    "douban_vote_count": 765456,
+    "douban_vote_count": 766674,
     "douban_title": "钢琴家",
     "douban_genre": "剧情, 传记, 战争, 音乐",
     "douban_director": "罗曼·波兰斯基",
@@ -1137,11 +1137,11 @@
     "douban_durations": "149分钟",
     "weighted_score": 94.5,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.395536"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.448837"
   },
   {
-    "id": 125,
+    "id": 124,
     "slug": "douban-1291568",
     "rt_url": "https://www.rottentomatoes.com/m/tokyo_story",
     "title": "Tokyo Story",
@@ -1162,7 +1162,7 @@
     "douban_id": "1291568",
     "douban_url": "https://movie.douban.com/subject/1291568/",
     "douban_score": 9.1,
-    "douban_vote_count": 165426,
+    "douban_vote_count": 165747,
     "douban_title": "东京物语",
     "douban_genre": "剧情, 家庭",
     "douban_director": "小津安二郎",
@@ -1190,13 +1190,13 @@
         "user": "Nakedself"
       }
     ],
-    "douban_rank": 125,
+    "douban_rank": 124,
     "douban_countries": "日本",
     "douban_durations": "136 分钟",
     "weighted_score": 94.3,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.397268"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.451421"
   },
   {
     "id": 93,
@@ -1220,7 +1220,7 @@
     "douban_id": "25814707",
     "douban_url": "https://movie.douban.com/subject/25814707/",
     "douban_score": 9.0,
-    "douban_vote_count": 428857,
+    "douban_vote_count": 429369,
     "douban_title": "小森林 冬春篇",
     "douban_genre": "剧情",
     "douban_director": "森淳一",
@@ -1253,8 +1253,8 @@
     "douban_durations": "120分钟",
     "weighted_score": 94.3,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.396645"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.450522"
   },
   {
     "id": 71,
@@ -1278,7 +1278,7 @@
     "douban_id": "35426925",
     "douban_url": "https://movie.douban.com/subject/35426925/",
     "douban_score": 9.1,
-    "douban_vote_count": 472695,
+    "douban_vote_count": 474664,
     "douban_title": "机器人之梦",
     "douban_genre": "剧情, 动画, 音乐",
     "douban_director": "巴勃罗·贝格尔",
@@ -1311,11 +1311,11 @@
     "douban_durations": "102分钟",
     "weighted_score": 94.3,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.396213"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.449918"
   },
   {
-    "id": 67,
+    "id": 66,
     "slug": "douban-1293908",
     "rt_url": "https://www.rottentomatoes.com/m/city_lights",
     "title": "City Lights",
@@ -1336,7 +1336,7 @@
     "douban_id": "1293908",
     "douban_url": "https://movie.douban.com/subject/1293908/",
     "douban_score": 9.3,
-    "douban_vote_count": 178577,
+    "douban_vote_count": 178896,
     "douban_title": "城市之光",
     "douban_genre": "喜剧, 剧情, 爱情",
     "douban_director": "查理·卓别林",
@@ -1364,13 +1364,13 @@
         "user": "芦哲峰"
       }
     ],
-    "douban_rank": 67,
+    "douban_rank": 66,
     "douban_countries": "美国",
     "douban_durations": "87分钟",
     "weighted_score": 94.2,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.396139"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.449761"
   },
   {
     "id": 171,
@@ -1394,7 +1394,7 @@
     "douban_id": "1295646",
     "douban_url": "https://movie.douban.com/subject/1295646/",
     "douban_score": 9.2,
-    "douban_vote_count": 93113,
+    "douban_vote_count": 93216,
     "douban_title": "大独裁者",
     "douban_genre": "喜剧, 剧情, 战争",
     "douban_director": "查理·卓别林",
@@ -1427,11 +1427,11 @@
     "douban_durations": "125 分钟",
     "weighted_score": 94.1,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.398185"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.452808"
   },
   {
-    "id": 191,
+    "id": 187,
     "slug": "douban-1304920",
     "rt_url": "",
     "title": "Harakiri",
@@ -1452,14 +1452,14 @@
     "douban_id": "1304920",
     "douban_url": "https://movie.douban.com/subject/1304920/",
     "douban_score": 9.4,
-    "douban_vote_count": 61924,
+    "douban_vote_count": 62143,
     "douban_title": "切腹",
     "douban_genre": "剧情, 动作, 悬疑",
     "douban_director": "小林正树",
     "douban_writers": null,
     "douban_cast": "仲代达矢, 石滨朗, 岩下志麻, 丹波哲郎, 三岛雅夫, 中谷一郎, 佐藤庆, 稻叶义男, 井川比佐志, 武内亨",
     "douban_synopsis": "宽永七年德川幕府第三代将军家光时，当时由于实施中央集权，削弱了许多诸侯大名的权力，曾经叱咤一时的武士阶级很多失业沦为浪人。残酷的现实使得无所事事的浪人经常跑到诸侯家，表示要切腹自杀，而势力被削弱无力招揽更多浪人的诸侯只得用钱打发他们走，于是这成为当时流行的敲诈手段。一天井伊家来了一位名叫千千岩求女的浪人，他也提出相同要求，家臣决定将计就计，让他切腹，结果千千岩求女在极度痛苦中咬舌死去。\n几个月以后又有一名叫津云半四郎（仲代达矢饰）的老浪人前来要求借井伊家宝地切腹自杀。其原因也是不堪生活的困苦，井伊家老（三国连太郎饰）出面。在切腹之前，津云要求讲下自己这辈子的故事……",
-    "douban_poster": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p983398708.jpg",
+    "douban_poster": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2151748293.jpg",
     "douban_comments": [
       {
         "comment": "用鲁迅先生的话说，通篇只有一个字：吃人。",
@@ -1480,16 +1480,16 @@
         "user": "焚紙樓"
       }
     ],
-    "douban_rank": 191,
+    "douban_rank": 187,
     "douban_countries": "日本",
     "douban_durations": "133分钟",
     "weighted_score": 94.0,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.398612"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.453275"
   },
   {
-    "id": 41,
+    "id": 40,
     "slug": "douban-1464526",
     "rt_url": "",
     "title": "Roaring Across the Horizon",
@@ -1510,7 +1510,7 @@
     "douban_id": "1464526",
     "douban_url": "https://movie.douban.com/subject/1464526/",
     "douban_score": 9.4,
-    "douban_vote_count": 114818,
+    "douban_vote_count": 115066,
     "douban_title": "横空出世",
     "douban_genre": "剧情, 历史",
     "douban_director": "陈国星",
@@ -1538,16 +1538,16 @@
         "user": "skylog（武汉）"
       }
     ],
-    "douban_rank": 41,
+    "douban_rank": 40,
     "douban_countries": "中国大陆",
     "douban_durations": "110分钟",
     "weighted_score": 94.0,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.395662"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.449020"
   },
   {
-    "id": 29,
+    "id": 28,
     "slug": "douban-1307856",
     "rt_url": "https://www.rottentomatoes.com/m/back_to_back_face_to_face",
     "title": "Back to Back, Face to Face",
@@ -1568,7 +1568,7 @@
     "douban_id": "1307856",
     "douban_url": "https://movie.douban.com/subject/1307856/",
     "douban_score": 9.4,
-    "douban_vote_count": 188846,
+    "douban_vote_count": 189240,
     "douban_title": "背靠背，脸对脸",
     "douban_genre": "剧情",
     "douban_director": "黄建新, 杨亚洲",
@@ -1596,13 +1596,13 @@
         "user": "朝暮雪"
       }
     ],
-    "douban_rank": 29,
+    "douban_rank": 28,
     "douban_countries": "中国大陆, 中国香港",
     "douban_durations": "148分钟, 205分钟(电视剧加长版)",
     "weighted_score": 94.0,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.395439"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.448644"
   },
   {
     "id": 15,
@@ -1626,7 +1626,7 @@
     "douban_id": "1418019",
     "douban_url": "https://movie.douban.com/subject/1418019/",
     "douban_score": 9.4,
-    "douban_vote_count": 521073,
+    "douban_vote_count": 521717,
     "douban_title": "大闹天宫",
     "douban_genre": "剧情, 动画, 奇幻, 古装",
     "douban_director": "万籁鸣",
@@ -1659,11 +1659,11 @@
     "douban_durations": "113分钟, 44分钟(上集), 69分钟(下集), 84分钟(40周年纪念版)",
     "weighted_score": 94.0,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.395115"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.448260"
   },
   {
-    "id": 201,
+    "id": 202,
     "slug": "douban-36809864",
     "rt_url": "https://www.rottentomatoes.com/m/dead_to_rights_2025",
     "title": "Dead to Rights",
@@ -1684,7 +1684,7 @@
     "douban_id": "36809864",
     "douban_url": "https://movie.douban.com/subject/36809864/",
     "douban_score": 8.7,
-    "douban_vote_count": 609447,
+    "douban_vote_count": 612721,
     "douban_title": "南京照相馆",
     "douban_genre": "剧情, 历史, 战争",
     "douban_director": "申奥",
@@ -1712,71 +1712,13 @@
         "user": "魔法少女老圆"
       }
     ],
-    "douban_rank": 201,
+    "douban_rank": 202,
     "douban_countries": "中国大陆",
     "douban_durations": "137分钟",
     "weighted_score": 93.9,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.398840"
-  },
-  {
-    "id": 19,
-    "slug": "douban-37116446",
-    "rt_url": "https://www.rottentomatoes.com/m/dear_you",
-    "title": "Dear You",
-    "original_title": "Dear You",
-    "year": 2026,
-    "rating": "PG-13",
-    "tomatometer": 91,
-    "audience_score": 98,
-    "genre": "Drama",
-    "director": "Hongchun Lan",
-    "writers": "Hongchun Lan, Leng Yang, Liyun Zhu, Xuanxuan Zheng",
-    "cast": "Sitong Li, Yantong Wang, Shaoqing Wu, Zheng Runqi, Xiaohui Wang, Fang Peisong",
-    "critics_consensus": null,
-    "synopsis": "A debt-ridden grandson travels to Thailand to find the grandfather he believes abandoned their family, hoping the man behind years of qiaopi letters and remittances can help pay his debts. Instead, he uncovers a lifelong act of love and sacrifice. Inspired by overseas Chinese traditions, DEAR YOU has become a breakout success, touching global audiences with its story of family and devotion.",
-    "release_date": "2026-04-30",
-    "runtime": "118 minutes",
-    "poster_url": "https://resizing.flixster.com/SQDyW0NRYBL2lh5sk9hPls5_X2s=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzBiNjBlYmM3LTA0ODItNGNkMy04MDgzLTQ3NWM4MmI3N2U5OC5qcGc=",
-    "douban_id": "37116446",
-    "douban_url": "https://movie.douban.com/subject/37116446/",
-    "douban_score": 9.3,
-    "douban_vote_count": 1101649,
-    "douban_title": "给阿嬷的情书",
-    "douban_genre": "剧情, 家庭",
-    "douban_director": "蓝鸿春",
-    "douban_writers": null,
-    "douban_cast": "李思潼, 王彦桐, 吴少卿, 郑润奇, 王晓慧, 赵曙光, 李德如, 李树浩, 乌萨·萨梅坎姆, 方培松",
-    "douban_synopsis": "潮汕阿嬷叶淑柔一直守着平淡的日子，安享晚年。孙子晓伟因债务缠身，瞒着家人远赴泰国，寻找传闻中的亿万富豪阿公郑木生。然而，晓伟最后却带回了一个震惊整个家族的消息：阿公早已不在人世，那个与阿嬷一直在书信中谈情说爱的，竟是一个陌生人。随着晓伟的调查，一段隐藏了半世纪的感情赫然袭来，击中了阿嬷的心。",
-    "douban_poster": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2931851430.jpg",
-    "douban_comments": [
-      {
-        "comment": "如果女性主义的发展是让我们有武器去抨击和贬低被时代背景钳制的女性，那只能说中国的女性主义发展得很失败。每个时代都有自己追求的可贵品质，那个时代或许是忠诚，这个时代或许是自由，这都是时代所赋予我们各自的局限性，追求本身并无高贵之分。希望评论区满口厌女标签的人，懂得什么才是真正的尊重女性和支持女性主义。\n最后，敬那个已逝去的年代，敬我们的来时路，敬散落在世界但仍心系祖国的华人。",
-        "rating": 5,
-        "time": "2026-05-01 22:25:39",
-        "user": "莓猫饼"
-      },
-      {
-        "comment": "最感动的是阿嬷知道木生60年就死了，第一句话就是谢南枝她带这么多孩子得多辛苦啊。😭",
-        "rating": 5,
-        "time": "2026-05-06 15:53:57",
-        "user": "廖新刚"
-      },
-      {
-        "comment": "真的大哭的地方是在信讲完后那段的处理，没有给阿嬷浓墨重彩的表情特写，镜头一拉，她要去看橄榄菜凉了没。镜头给那么松，一切都不浓墨重彩地给出来，但都能深切地舒展开来。那个门框，雨天，青苔，我完全闻得见味道，所有的爱恨遗憾在那一刻落地又具体，各自心中凭说。真的完全沉得住气，完全是千钧之力。",
-        "rating": 5,
-        "time": "2026-04-26 09:31:38",
-        "user": "斗子"
-      }
-    ],
-    "douban_rank": 19,
-    "douban_countries": "中国大陆",
-    "douban_durations": "118分钟",
-    "weighted_score": 93.9,
-    "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.395197"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.453720"
   },
   {
     "id": 18,
@@ -1800,7 +1742,7 @@
     "douban_id": "1307914",
     "douban_url": "https://movie.douban.com/subject/1307914/",
     "douban_score": 9.3,
-    "douban_vote_count": 1595781,
+    "douban_vote_count": 1597872,
     "douban_title": "无间道",
     "douban_genre": "剧情, 犯罪, 惊悚",
     "douban_director": "刘伟强, 麦兆辉",
@@ -1833,8 +1775,8 @@
     "douban_durations": "101分钟, 97分钟(导演剪辑版)",
     "weighted_score": 93.9,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.395177"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.448346"
   },
   {
     "id": 44,
@@ -1858,7 +1800,7 @@
     "douban_id": "1291572",
     "douban_url": "https://movie.douban.com/subject/1291572/",
     "douban_score": 9.2,
-    "douban_vote_count": 875393,
+    "douban_vote_count": 876706,
     "douban_title": "指环王2：双塔奇兵",
     "douban_genre": "剧情, 动作, 奇幻, 冒险",
     "douban_director": "彼得·杰克逊",
@@ -1891,8 +1833,8 @@
     "douban_durations": "180分钟, 223分钟(加长版), 235分钟(蓝光加长版)",
     "weighted_score": 93.8,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.395719"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.449140"
   },
   {
     "id": 192,
@@ -1916,7 +1858,7 @@
     "douban_id": "35811064",
     "douban_url": "https://movie.douban.com/subject/35811064/",
     "douban_score": 8.7,
-    "douban_vote_count": 791785,
+    "douban_vote_count": 849811,
     "douban_title": "欢迎来龙餐馆",
     "douban_genre": "剧情, 战争",
     "douban_director": "文牧野",
@@ -1949,11 +1891,69 @@
     "douban_durations": "140分钟",
     "weighted_score": 93.6,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.398631"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.453437"
   },
   {
-    "id": 230,
+    "id": 19,
+    "slug": "douban-37116446",
+    "rt_url": "https://www.rottentomatoes.com/m/dear_you",
+    "title": "Dear You",
+    "original_title": "Dear You",
+    "year": 2026,
+    "rating": "PG-13",
+    "tomatometer": 91,
+    "audience_score": 97,
+    "genre": "Drama",
+    "director": "Hongchun Lan",
+    "writers": "Hongchun Lan, Leng Yang, Liyun Zhu, Xuanxuan Zheng",
+    "cast": "Sitong Li, Yantong Wang, Shaoqing Wu, Zheng Runqi, Xiaohui Wang, Fang Peisong",
+    "critics_consensus": null,
+    "synopsis": "A debt-ridden grandson travels to Thailand to find the grandfather he believes abandoned their family, hoping the man behind years of qiaopi letters and remittances can help pay his debts. Instead, he uncovers a lifelong act of love and sacrifice. Inspired by overseas Chinese traditions, DEAR YOU has become a breakout success, touching global audiences with its story of family and devotion.",
+    "release_date": "2026-04-30",
+    "runtime": "118 minutes",
+    "poster_url": "https://resizing.flixster.com/SQDyW0NRYBL2lh5sk9hPls5_X2s=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzBiNjBlYmM3LTA0ODItNGNkMy04MDgzLTQ3NWM4MmI3N2U5OC5qcGc=",
+    "douban_id": "37116446",
+    "douban_url": "https://movie.douban.com/subject/37116446/",
+    "douban_score": 9.3,
+    "douban_vote_count": 1116945,
+    "douban_title": "给阿嬷的情书",
+    "douban_genre": "剧情, 家庭",
+    "douban_director": "蓝鸿春",
+    "douban_writers": null,
+    "douban_cast": "李思潼, 王彦桐, 吴少卿, 郑润奇, 王晓慧, 赵曙光, 李德如, 李树浩, 乌萨·萨梅坎姆, 方培松",
+    "douban_synopsis": "潮汕阿嬷叶淑柔一直守着平淡的日子，安享晚年。孙子晓伟因债务缠身，瞒着家人远赴泰国，寻找传闻中的亿万富豪阿公郑木生。然而，晓伟最后却带回了一个震惊整个家族的消息：阿公早已不在人世，那个与阿嬷一直在书信中谈情说爱的，竟是一个陌生人。随着晓伟的调查，一段隐藏了半世纪的感情赫然袭来，击中了阿嬷的心。",
+    "douban_poster": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2931851430.jpg",
+    "douban_comments": [
+      {
+        "comment": "如果女性主义的发展是让我们有武器去抨击和贬低被时代背景钳制的女性，那只能说中国的女性主义发展得很失败。每个时代都有自己追求的可贵品质，那个时代或许是忠诚，这个时代或许是自由，这都是时代所赋予我们各自的局限性，追求本身并无高贵之分。希望评论区满口厌女标签的人，懂得什么才是真正的尊重女性和支持女性主义。\n最后，敬那个已逝去的年代，敬我们的来时路，敬散落在世界但仍心系祖国的华人。",
+        "rating": 5,
+        "time": "2026-05-01 22:25:39",
+        "user": "莓猫饼"
+      },
+      {
+        "comment": "最感动的是阿嬷知道木生60年就死了，第一句话就是谢南枝她带这么多孩子得多辛苦啊。😭",
+        "rating": 5,
+        "time": "2026-05-06 15:53:57",
+        "user": "廖新刚"
+      },
+      {
+        "comment": "真的大哭的地方是在信讲完后那段的处理，没有给阿嬷浓墨重彩的表情特写，镜头一拉，她要去看橄榄菜凉了没。镜头给那么松，一切都不浓墨重彩地给出来，但都能深切地舒展开来。那个门框，雨天，青苔，我完全闻得见味道，所有的爱恨遗憾在那一刻落地又具体，各自心中凭说。真的完全沉得住气，完全是千钧之力。",
+        "rating": 5,
+        "time": "2026-04-26 09:31:38",
+        "user": "斗子"
+      }
+    ],
+    "douban_rank": 19,
+    "douban_countries": "中国大陆",
+    "douban_durations": "118分钟",
+    "weighted_score": 93.6,
+    "category": "豆瓣Top250",
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.448374"
+  },
+  {
+    "id": 229,
     "slug": "douban-1300056",
     "rt_url": "https://www.rottentomatoes.com/m/400_blows",
     "title": "The 400 Blows",
@@ -1974,7 +1974,7 @@
     "douban_id": "1300056",
     "douban_url": "https://movie.douban.com/subject/1300056/",
     "douban_score": 8.9,
-    "douban_vote_count": 149036,
+    "douban_vote_count": 149311,
     "douban_title": "四百击",
     "douban_genre": "犯罪, 剧情",
     "douban_director": "弗朗索瓦·特吕弗",
@@ -2002,13 +2002,13 @@
         "user": "修复的薄码.AVI"
       }
     ],
-    "douban_rank": 230,
+    "douban_rank": 229,
     "douban_countries": "法国",
     "douban_durations": "99分钟",
     "weighted_score": 93.5,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.399461"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.454542"
   },
   {
     "id": 179,
@@ -2032,7 +2032,7 @@
     "douban_id": "1292348",
     "douban_url": "https://movie.douban.com/subject/1292348/",
     "douban_score": 8.9,
-    "douban_vote_count": 224664,
+    "douban_vote_count": 225660,
     "douban_title": "洛城机密",
     "douban_genre": "剧情, 犯罪, 悬疑, 惊悚",
     "douban_director": "柯蒂斯·汉森",
@@ -2065,11 +2065,11 @@
     "douban_durations": "138分钟",
     "weighted_score": 93.5,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.398359"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.453053"
   },
   {
-    "id": 120,
+    "id": 119,
     "slug": "douban-1293749",
     "rt_url": "https://www.rottentomatoes.com/m/its_a_wonderful_life",
     "title": "It's a Wonderful Life",
@@ -2090,7 +2090,7 @@
     "douban_id": "1293749",
     "douban_url": "https://movie.douban.com/subject/1293749/",
     "douban_score": 9.2,
-    "douban_vote_count": 125036,
+    "douban_vote_count": 125337,
     "douban_title": "生活多美好",
     "douban_genre": "剧情, 爱情, 奇幻",
     "douban_director": "弗兰克·卡普拉",
@@ -2118,13 +2118,13 @@
         "user": "小薛"
       }
     ],
-    "douban_rank": 120,
+    "douban_rank": 119,
     "douban_countries": "美国",
     "douban_durations": "130分钟",
     "weighted_score": 93.5,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.397174"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.451284"
   },
   {
     "id": 115,
@@ -2148,7 +2148,7 @@
     "douban_id": "1292329",
     "douban_url": "https://movie.douban.com/subject/1292329/",
     "douban_score": 8.9,
-    "douban_vote_count": 384574,
+    "douban_vote_count": 385473,
     "douban_title": "牯岭街少年杀人事件",
     "douban_genre": "剧情, 犯罪",
     "douban_director": "杨德昌",
@@ -2181,8 +2181,8 @@
     "douban_durations": "237分钟(导演剪辑版)",
     "weighted_score": 93.5,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.397079"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.451170"
   },
   {
     "id": 58,
@@ -2206,7 +2206,7 @@
     "douban_id": "1293839",
     "douban_url": "https://movie.douban.com/subject/1293839/",
     "douban_score": 9.1,
-    "douban_vote_count": 1063901,
+    "douban_vote_count": 1064906,
     "douban_title": "罗马假日",
     "douban_genre": "喜剧, 剧情, 爱情",
     "douban_director": "威廉·惠勒",
@@ -2239,8 +2239,8 @@
     "douban_durations": "118分钟",
     "weighted_score": 93.4,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.395975"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.449540"
   },
   {
     "id": 233,
@@ -2264,7 +2264,7 @@
     "douban_id": "1293318",
     "douban_url": "https://movie.douban.com/subject/1293318/",
     "douban_score": 8.7,
-    "douban_vote_count": 441107,
+    "douban_vote_count": 441273,
     "douban_title": "萤火虫之墓",
     "douban_genre": "动画, 剧情, 战争",
     "douban_director": "高畑勋",
@@ -2297,8 +2297,8 @@
     "douban_durations": "89分钟",
     "weighted_score": 93.3,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.399524"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.454675"
   },
   {
     "id": 84,
@@ -2322,7 +2322,7 @@
     "douban_id": "1292656",
     "douban_url": "https://movie.douban.com/subject/1292656/",
     "douban_score": 9.0,
-    "douban_vote_count": 832335,
+    "douban_vote_count": 833498,
     "douban_title": "心灵捕手",
     "douban_genre": "剧情",
     "douban_director": "格斯·范·桑特",
@@ -2355,8 +2355,8 @@
     "douban_durations": "126分钟",
     "weighted_score": 93.3,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.396477"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.450274"
   },
   {
     "id": 2,
@@ -2380,7 +2380,7 @@
     "douban_id": "1291546",
     "douban_url": "https://movie.douban.com/subject/1291546/",
     "douban_score": 9.6,
-    "douban_vote_count": 2466143,
+    "douban_vote_count": 2469460,
     "douban_title": "霸王别姬",
     "douban_genre": "剧情, 爱情, 同性",
     "douban_director": "陈凯歌",
@@ -2413,8 +2413,8 @@
     "douban_durations": "171分钟, 155分钟(美国剧场版)",
     "weighted_score": 93.3,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.394809"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.447843"
   },
   {
     "id": 48,
@@ -2438,7 +2438,7 @@
     "douban_id": "1900841",
     "douban_url": "https://movie.douban.com/subject/1900841/",
     "douban_score": 9.2,
-    "douban_vote_count": 642713,
+    "douban_vote_count": 643449,
     "douban_title": "窃听风暴",
     "douban_genre": "剧情, 悬疑",
     "douban_director": "弗洛里安·亨克尔·冯·多纳斯马尔克",
@@ -2471,8 +2471,8 @@
     "douban_durations": "137分钟",
     "weighted_score": 93.2,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.395792"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.449254"
   },
   {
     "id": 42,
@@ -2496,7 +2496,7 @@
     "douban_id": "1851857",
     "douban_url": "https://movie.douban.com/subject/1851857/",
     "douban_score": 9.2,
-    "douban_vote_count": 1218859,
+    "douban_vote_count": 1220388,
     "douban_title": "蝙蝠侠：黑暗骑士",
     "douban_genre": "剧情, 动作, 科幻, 犯罪, 惊悚",
     "douban_director": "克里斯托弗·诺兰",
@@ -2529,8 +2529,8 @@
     "douban_durations": "152分钟",
     "weighted_score": 93.2,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.395682"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.449077"
   },
   {
     "id": 148,
@@ -2554,7 +2554,7 @@
     "douban_id": "1296339",
     "douban_url": "https://movie.douban.com/subject/1296339/",
     "douban_score": 8.8,
-    "douban_vote_count": 824445,
+    "douban_vote_count": 825874,
     "douban_title": "爱在黎明破晓前",
     "douban_genre": "剧情, 爱情",
     "douban_director": "理查德·林克莱特",
@@ -2587,8 +2587,8 @@
     "douban_durations": "101分钟",
     "weighted_score": 93.1,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.397724"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.452118"
   },
   {
     "id": 64,
@@ -2612,7 +2612,7 @@
     "douban_id": "1292849",
     "douban_url": "https://movie.douban.com/subject/1292849/",
     "douban_score": 9.1,
-    "douban_vote_count": 741768,
+    "douban_vote_count": 742677,
     "douban_title": "拯救大兵瑞恩",
     "douban_genre": "剧情, 战争",
     "douban_director": "史蒂文·斯皮尔伯格",
@@ -2645,11 +2645,11 @@
     "douban_durations": "169分钟",
     "weighted_score": 93.1,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.396083"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.449706"
   },
   {
-    "id": 247,
+    "id": 245,
     "slug": "douban-4719384",
     "rt_url": "",
     "title": "Sorrows and Joys of a Middle-Aged Man",
@@ -2670,7 +2670,7 @@
     "douban_id": "4719384",
     "douban_url": "https://movie.douban.com/subject/4719384/",
     "douban_score": 9.3,
-    "douban_vote_count": 33325,
+    "douban_vote_count": 33476,
     "douban_title": "哀乐中年",
     "douban_genre": "剧情, 爱情, 家庭",
     "douban_director": "桑弧",
@@ -2680,34 +2680,34 @@
     "douban_poster": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2926457320.jpg",
     "douban_comments": [
       {
-        "user": "狄飞惊",
-        "rating": 4,
         "comment": "无论思想还是技法，都是相当超前，找到李安的根了，看来也不完全是在小津那里，算是一点欣慰了，很早的年代，中国也有很好的电影。石挥和朗雄真是神似啊，只是他们之后，中国旧派父亲形象，我们还能指望谁？",
-        "time": "2011-09-20 19:59:03"
+        "rating": 4,
+        "time": "2011-09-20 19:59:03",
+        "user": "狄飞惊"
       },
       {
-        "user": "欢乐分裂",
-        "rating": 5,
         "comment": "2025-6-8重看；“我觉得我们中国人只有青年和老年，好像没有中年似的，其实中年最宝贵”“你以为他们是年轻人吗？他们不过是未老先衰的一群”“我们只关心死，很却很少关心怎么活”振聋发聩啊，影片之先瞻叹为观止，不仅看穿父母与子女间无法陪伴始终的真相，更犀利点出各种人际关系的虚伪和脆弱，利益会驱动人心退缩回自己的安全范围；甚至连教育观念也是先进的——不要体罚，对比今日是否汗颜？屡次提及小学教员的穷困，惜乎小学教员的地位和收入在半个多个世纪后仍未得到改善！以及“大学生就能找到工作了吗”得到全场会心笑声，也是令人心酸，许多事都不能对比，一比一整个伤心，何止不过时，论倒退也在理——现在还有这么精彩的国产电影吗，还有这么充满生活气息的演员吗？",
-        "time": "2011-09-13 20:13:39"
+        "rating": 5,
+        "time": "2011-09-13 20:13:39",
+        "user": "欢乐分裂"
       },
       {
-        "user": "付玲",
-        "rating": 5,
         "comment": "那时候他们说，体罚孩子已经过时了。",
-        "time": "2015-09-30 16:24:59"
+        "rating": 5,
+        "time": "2015-09-30 16:24:59",
+        "user": "付玲"
       }
     ],
-    "douban_rank": 247,
+    "douban_rank": 245,
     "douban_countries": "中国大陆",
     "douban_durations": "100分钟",
     "weighted_score": 93.0,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.399814"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.455098"
   },
   {
-    "id": 158,
+    "id": 153,
     "slug": "douban-1424552",
     "rt_url": "",
     "title": "Decisive Engagement: The Liaoxi Shenyang Campaign",
@@ -2728,7 +2728,7 @@
     "douban_id": "1424552",
     "douban_url": "https://movie.douban.com/subject/1424552/",
     "douban_score": 9.3,
-    "douban_vote_count": 44943,
+    "douban_vote_count": 45216,
     "douban_title": "大决战之辽沈战役",
     "douban_genre": "剧情, 历史, 战争",
     "douban_director": "李俊, 杨光远",
@@ -2756,16 +2756,16 @@
         "user": "皓宇"
       }
     ],
-    "douban_rank": 158,
+    "douban_rank": 153,
     "douban_countries": "中国大陆",
     "douban_durations": "222分钟",
     "weighted_score": 93.0,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.397913"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.452252"
   },
   {
-    "id": 118,
+    "id": 117,
     "slug": "douban-1294194",
     "rt_url": "https://www.rottentomatoes.com/m/city-of-sadness",
     "title": "A City of Sadness",
@@ -2786,7 +2786,7 @@
     "douban_id": "1294194",
     "douban_url": "https://movie.douban.com/subject/1294194/",
     "douban_score": 9.0,
-    "douban_vote_count": 152414,
+    "douban_vote_count": 152949,
     "douban_title": "悲情城市",
     "douban_genre": "剧情, 历史",
     "douban_director": "侯孝贤",
@@ -2814,13 +2814,13 @@
         "user": "Orangeyuwen"
       }
     ],
-    "douban_rank": 118,
+    "douban_rank": 117,
     "douban_countries": "中国台湾",
     "douban_durations": "157分钟",
     "weighted_score": 93.0,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.397135"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.451227"
   },
   {
     "id": 91,
@@ -2844,7 +2844,7 @@
     "douban_id": "36283000",
     "douban_url": "https://movie.douban.com/subject/36283000/",
     "douban_score": 9.3,
-    "douban_vote_count": 116299,
+    "douban_vote_count": 116688,
     "douban_title": "进击的巨人 最终季 完结篇 后篇",
     "douban_genre": "剧情, 动作, 科幻, 动画",
     "douban_director": null,
@@ -2858,11 +2858,11 @@
     "douban_durations": null,
     "weighted_score": 93.0,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.396608"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.450466"
   },
   {
-    "id": 60,
+    "id": 59,
     "slug": "douban-1303913",
     "rt_url": "https://www.rottentomatoes.com/m/the_mad_phoenix",
     "title": "The Mad Phoenix",
@@ -2883,7 +2883,7 @@
     "douban_id": "1303913",
     "douban_url": "https://movie.douban.com/subject/1303913/",
     "douban_score": 9.3,
-    "douban_vote_count": 108924,
+    "douban_vote_count": 109228,
     "douban_title": "南海十三郎",
     "douban_genre": "剧情, 传记, 爱情",
     "douban_director": "高志森",
@@ -2911,13 +2911,13 @@
         "user": "次非"
       }
     ],
-    "douban_rank": 60,
+    "douban_rank": 59,
     "douban_countries": "中国香港",
     "douban_durations": "110分钟",
     "weighted_score": 93.0,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.396010"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.449567"
   },
   {
     "id": 49,
@@ -2941,7 +2941,7 @@
     "douban_id": "1295399",
     "douban_url": "https://movie.douban.com/subject/1295399/",
     "douban_score": 9.3,
-    "douban_vote_count": 243740,
+    "douban_vote_count": 244247,
     "douban_title": "七武士",
     "douban_genre": "动作, 冒险, 剧情",
     "douban_director": "黑泽明",
@@ -2974,8 +2974,8 @@
     "douban_durations": "207分钟, 160分钟(国际版), 150分钟(英国初版), 190分钟(英国1991重映版), 141分钟(美国初版), 203分钟(美国重映版)",
     "weighted_score": 93.0,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.395809"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.449281"
   },
   {
     "id": 25,
@@ -2999,7 +2999,7 @@
     "douban_id": "6786002",
     "douban_url": "https://movie.douban.com/subject/6786002/",
     "douban_score": 9.3,
-    "douban_vote_count": 1321721,
+    "douban_vote_count": 1323690,
     "douban_title": "触不可及",
     "douban_genre": "剧情, 喜剧",
     "douban_director": "奥利维埃·纳卡什, 埃里克·托莱达诺",
@@ -3032,8 +3032,8 @@
     "douban_durations": "112分钟",
     "weighted_score": 93.0,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.395322"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.448546"
   },
   {
     "id": 22,
@@ -3057,7 +3057,7 @@
     "douban_id": "1292365",
     "douban_url": "https://movie.douban.com/subject/1292365/",
     "douban_score": 9.3,
-    "douban_vote_count": 989979,
+    "douban_vote_count": 991259,
     "douban_title": "活着",
     "douban_genre": "剧情, 历史, 家庭",
     "douban_director": "张艺谋",
@@ -3090,8 +3090,8 @@
     "douban_durations": "132分钟",
     "weighted_score": 93.0,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.395259"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.448461"
   },
   {
     "id": 45,
@@ -3115,7 +3115,7 @@
     "douban_id": "1291828",
     "douban_url": "https://movie.douban.com/subject/1291828/",
     "douban_score": 9.2,
-    "douban_vote_count": 753564,
+    "douban_vote_count": 754336,
     "douban_title": "天堂电影院",
     "douban_genre": "剧情, 爱情",
     "douban_director": "朱塞佩·托纳多雷",
@@ -3148,8 +3148,8 @@
     "douban_durations": "173分钟(导演剪辑版), 125分钟, 124分钟(中国大陆)",
     "weighted_score": 92.9,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.395737"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.449170"
   },
   {
     "id": 36,
@@ -3173,7 +3173,7 @@
     "douban_id": "3793023",
     "douban_url": "https://movie.douban.com/subject/3793023/",
     "douban_score": 9.2,
-    "douban_vote_count": 2111618,
+    "douban_vote_count": 2114153,
     "douban_title": "三傻大闹宝莱坞",
     "douban_genre": "剧情, 喜剧, 爱情, 歌舞",
     "douban_director": "拉吉库马尔·希拉尼",
@@ -3206,11 +3206,11 @@
     "douban_durations": "171分钟(印度)",
     "weighted_score": 92.9,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.395572"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.448909"
   },
   {
-    "id": 232,
+    "id": 230,
     "slug": "douban-1302210",
     "rt_url": "https://www.rottentomatoes.com/m/goddess-shen-nu",
     "title": "The Goddess",
@@ -3231,7 +3231,7 @@
     "douban_id": "1302210",
     "douban_url": "https://movie.douban.com/subject/1302210/",
     "douban_score": 9.1,
-    "douban_vote_count": 49328,
+    "douban_vote_count": 49430,
     "douban_title": "神女",
     "douban_genre": "剧情",
     "douban_director": "吴永刚",
@@ -3259,16 +3259,16 @@
         "user": "唐小万"
       }
     ],
-    "douban_rank": 232,
+    "douban_rank": 230,
     "douban_countries": "中国大陆",
     "douban_durations": "76分钟",
     "weighted_score": 92.8,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.399504"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.454578"
   },
   {
-    "id": 160,
+    "id": 159,
     "slug": "douban-1293323",
     "rt_url": "https://www.rottentomatoes.com/m/raise_the_red_lantern",
     "title": "Raise the Red Lantern",
@@ -3285,11 +3285,11 @@
     "synopsis": "Teenage Songlian (Gong Li), whose family has been devastated by the recent death of her father, becomes the third concubine of wealthy Master Chen (Ma Jingwu). She soon discovers that behind the palatial luxury of life in the master's house, she and her fellow concubines, Zhuoyan (Cao Cuifeng) and Meishan (He Caifei), are pitted against each other in a struggle for his affections. The situation inevitably leads to deception, jealous rages and the revelation of each other's darkest secrets.",
     "release_date": "1991-10-10",
     "runtime": "125 minutes",
-    "poster_url": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p14726_p_v8_aa.jpg",
+    "poster_url": "https://resizing.flixster.com/jW5KTOumhru1isuWGWt-kq2wfUE=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2Q4YzBiZTdkLTcwNmYtNGI5Mi1hODk4LWM3Yzk0MDg4ZGNiYS5qcGc=",
     "douban_id": "1293323",
     "douban_url": "https://movie.douban.com/subject/1293323/",
     "douban_score": 8.8,
-    "douban_vote_count": 393954,
+    "douban_vote_count": 395803,
     "douban_title": "大红灯笼高高挂",
     "douban_genre": "剧情",
     "douban_director": "张艺谋",
@@ -3317,13 +3317,13 @@
         "user": "bird"
       }
     ],
-    "douban_rank": 160,
+    "douban_rank": 159,
     "douban_countries": "中国大陆, 中国香港, 中国台湾",
     "douban_durations": "125 分钟",
     "weighted_score": 92.8,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.397956"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.452468"
   },
   {
     "id": 68,
@@ -3347,7 +3347,7 @@
     "douban_id": "1292224",
     "douban_url": "https://movie.douban.com/subject/1292224/",
     "douban_score": 9.1,
-    "douban_vote_count": 614765,
+    "douban_vote_count": 615297,
     "douban_title": "飞越疯人院",
     "douban_genre": "剧情",
     "douban_director": "米洛斯·福尔曼",
@@ -3380,8 +3380,8 @@
     "douban_durations": "133分钟",
     "weighted_score": 92.8,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.396158"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.449830"
   },
   {
     "id": 62,
@@ -3405,7 +3405,7 @@
     "douban_id": "1292434",
     "douban_url": "https://movie.douban.com/subject/1292434/",
     "douban_score": 9.1,
-    "douban_vote_count": 535253,
+    "douban_vote_count": 536776,
     "douban_title": "一一",
     "douban_genre": "剧情, 爱情, 家庭",
     "douban_director": "杨德昌",
@@ -3438,8 +3438,8 @@
     "douban_durations": "173分钟",
     "weighted_score": 92.8,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.396047"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.449651"
   },
   {
     "id": 55,
@@ -3463,7 +3463,7 @@
     "douban_id": "2129039",
     "douban_url": "https://movie.douban.com/subject/2129039/",
     "douban_score": 9.1,
-    "douban_vote_count": 1528549,
+    "douban_vote_count": 1530313,
     "douban_title": "飞屋环游记",
     "douban_genre": "剧情, 喜剧, 动画, 冒险",
     "douban_director": "彼特·道格特, 鲍勃·彼德森",
@@ -3496,8 +3496,8 @@
     "douban_durations": "96分钟",
     "weighted_score": 92.8,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.395920"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.449453"
   },
   {
     "id": 106,
@@ -3521,7 +3521,7 @@
     "douban_id": "1293544",
     "douban_url": "https://movie.douban.com/subject/1293544/",
     "douban_score": 8.9,
-    "douban_vote_count": 1036345,
+    "douban_vote_count": 1037785,
     "douban_title": "沉默的羔羊",
     "douban_genre": "剧情, 犯罪, 惊悚",
     "douban_director": "乔纳森·戴米",
@@ -3554,11 +3554,11 @@
     "douban_durations": "118分钟",
     "weighted_score": 92.6,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.396900"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.450909"
   },
   {
-    "id": 187,
+    "id": 188,
     "slug": "douban-1291879",
     "rt_url": "https://www.rottentomatoes.com/m/rashomon",
     "title": "Rashomon",
@@ -3579,7 +3579,7 @@
     "douban_id": "1291879",
     "douban_url": "https://movie.douban.com/subject/1291879/",
     "douban_score": 8.8,
-    "douban_vote_count": 367520,
+    "douban_vote_count": 368064,
     "douban_title": "罗生门",
     "douban_genre": "剧情, 犯罪, 悬疑",
     "douban_director": "黑泽明",
@@ -3607,13 +3607,13 @@
         "user": "Over5"
       }
     ],
-    "douban_rank": 187,
+    "douban_rank": 188,
     "douban_countries": "日本",
     "douban_durations": "88分钟",
     "weighted_score": 92.5,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.398515"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.453311"
   },
   {
     "id": 12,
@@ -3637,7 +3637,7 @@
     "douban_id": "1292064",
     "douban_url": "https://movie.douban.com/subject/1292064/",
     "douban_score": 9.4,
-    "douban_vote_count": 2063699,
+    "douban_vote_count": 2067124,
     "douban_title": "楚门的世界",
     "douban_genre": "剧情, 科幻",
     "douban_director": "彼得·威尔",
@@ -3670,8 +3670,8 @@
     "douban_durations": "103分钟",
     "weighted_score": 92.5,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.395055"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.448174"
   },
   {
     "id": 100,
@@ -3695,7 +3695,7 @@
     "douban_id": "1292208",
     "douban_url": "https://movie.douban.com/subject/1292208/",
     "douban_score": 9.0,
-    "douban_vote_count": 340354,
+    "douban_vote_count": 340727,
     "douban_title": "上帝之城",
     "douban_genre": "犯罪, 剧情",
     "douban_director": "费尔南多·梅里尔斯, 卡蒂亚·伦德",
@@ -3728,8 +3728,8 @@
     "douban_durations": "130分钟",
     "weighted_score": 92.4,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.396778"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.450715"
   },
   {
     "id": 196,
@@ -3753,7 +3753,7 @@
     "douban_id": "35712804",
     "douban_url": "https://movie.douban.com/subject/35712804/",
     "douban_score": 8.8,
-    "douban_vote_count": 323484,
+    "douban_vote_count": 324351,
     "douban_title": "首尔之春",
     "douban_genre": "剧情",
     "douban_director": "金性洙",
@@ -3786,11 +3786,11 @@
     "douban_durations": "141分钟",
     "weighted_score": 92.3,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.398721"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.453546"
   },
   {
-    "id": 180,
+    "id": 181,
     "slug": "douban-2363506",
     "rt_url": "https://www.rottentomatoes.com/m/like_stars_on_earth",
     "title": "Like Stars on Earth",
@@ -3811,7 +3811,7 @@
     "douban_id": "2363506",
     "douban_url": "https://movie.douban.com/subject/2363506/",
     "douban_score": 8.9,
-    "douban_vote_count": 222682,
+    "douban_vote_count": 222912,
     "douban_title": "地球上的星星",
     "douban_genre": "剧情, 儿童, 家庭",
     "douban_director": "阿米尔·汗",
@@ -3839,13 +3839,13 @@
         "user": "sherrylee"
       }
     ],
-    "douban_rank": 180,
+    "douban_rank": 181,
     "douban_countries": "印度",
     "douban_durations": "165分钟",
     "weighted_score": 92.3,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.398380"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.453109"
   },
   {
     "id": 213,
@@ -3869,7 +3869,7 @@
     "douban_id": "25954475",
     "douban_url": "https://movie.douban.com/subject/25954475/",
     "douban_score": 8.8,
-    "douban_vote_count": 283178,
+    "douban_vote_count": 283564,
     "douban_title": "聚焦",
     "douban_genre": "剧情, 传记",
     "douban_director": "汤姆·麦卡锡",
@@ -3902,8 +3902,8 @@
     "douban_durations": "128分钟",
     "weighted_score": 92.2,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.399096"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.454057"
   },
   {
     "id": 211,
@@ -3927,7 +3927,7 @@
     "douban_id": "30257175",
     "douban_url": "https://movie.douban.com/subject/30257175/",
     "douban_score": 8.8,
-    "douban_vote_count": 284307,
+    "douban_vote_count": 285321,
     "douban_title": "燃烧女子的肖像",
     "douban_genre": "剧情, 爱情, 同性",
     "douban_director": "瑟琳·席安玛",
@@ -3960,8 +3960,8 @@
     "douban_durations": "121分钟",
     "weighted_score": 92.2,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.399055"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.454000"
   },
   {
     "id": 193,
@@ -3985,7 +3985,7 @@
     "douban_id": "2222996",
     "douban_url": "https://movie.douban.com/subject/2222996/",
     "douban_score": 8.8,
-    "douban_vote_count": 338797,
+    "douban_vote_count": 339312,
     "douban_title": "步履不停",
     "douban_genre": "剧情, 家庭",
     "douban_director": "是枝裕和",
@@ -4018,8 +4018,8 @@
     "douban_durations": "115分钟",
     "weighted_score": 92.2,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.398651"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.453465"
   },
   {
     "id": 61,
@@ -4043,7 +4043,7 @@
     "douban_id": "1291571",
     "douban_url": "https://movie.douban.com/subject/1291571/",
     "douban_score": 9.1,
-    "douban_vote_count": 980305,
+    "douban_vote_count": 981749,
     "douban_title": "指环王1：护戒使者",
     "douban_genre": "剧情, 动作, 奇幻, 冒险",
     "douban_director": "彼得·杰克逊",
@@ -4076,8 +4076,8 @@
     "douban_durations": "179分钟, 208分钟(加长版), 228分钟(蓝光加长版)",
     "weighted_score": 92.2,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.396027"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.449623"
   },
   {
     "id": 32,
@@ -4101,7 +4101,7 @@
     "douban_id": "25958717",
     "douban_url": "https://movie.douban.com/subject/25958717/",
     "douban_score": 9.3,
-    "douban_vote_count": 809669,
+    "douban_vote_count": 811612,
     "douban_title": "海蒂和爷爷",
     "douban_genre": "剧情, 冒险, 家庭",
     "douban_director": "阿兰·葛斯彭纳",
@@ -4134,11 +4134,11 @@
     "douban_durations": "111分钟",
     "weighted_score": 92.1,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.395498"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.448761"
   },
   {
-    "id": 181,
+    "id": 180,
     "slug": "douban-1292206",
     "rt_url": "",
     "title": "Underground",
@@ -4159,7 +4159,7 @@
     "douban_id": "1292206",
     "douban_url": "https://movie.douban.com/subject/1292206/",
     "douban_score": 9.2,
-    "douban_vote_count": 89535,
+    "douban_vote_count": 89877,
     "douban_title": "地下",
     "douban_genre": "剧情, 战争",
     "douban_director": "埃米尔·库斯图里察",
@@ -4187,16 +4187,16 @@
         "user": "大头绿豆"
       }
     ],
-    "douban_rank": 181,
+    "douban_rank": 180,
     "douban_countries": "南斯拉夫, 法国, 德国, 保加利亚, 捷克, 匈牙利, 英国, 美国",
     "douban_durations": "170 分钟, 167 分钟(美国), 320 分钟(导演剪辑版)",
     "weighted_score": 92.0,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.398398"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.453080"
   },
   {
-    "id": 176,
+    "id": 174,
     "slug": "douban-3037329",
     "rt_url": "",
     "title": "The Rising Star Kindergarten",
@@ -4217,7 +4217,7 @@
     "douban_id": "3037329",
     "douban_url": "https://movie.douban.com/subject/3037329/",
     "douban_score": 9.2,
-    "douban_vote_count": 50926,
+    "douban_vote_count": 51024,
     "douban_title": "遥望南方的童年",
     "douban_genre": "剧情",
     "douban_director": "易寒",
@@ -4245,13 +4245,13 @@
         "user": "nicebei"
       }
     ],
-    "douban_rank": 176,
+    "douban_rank": 174,
     "douban_countries": "中国大陆",
     "douban_durations": "91分钟",
     "weighted_score": 92.0,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.398282"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.452908"
   },
   {
     "id": 108,
@@ -4275,7 +4275,7 @@
     "douban_id": "1291832",
     "douban_url": "https://movie.douban.com/subject/1291832/",
     "douban_score": 8.9,
-    "douban_vote_count": 981983,
+    "douban_vote_count": 983517,
     "douban_title": "低俗小说",
     "douban_genre": "剧情, 喜剧, 犯罪",
     "douban_director": "昆汀·塔伦蒂诺",
@@ -4308,8 +4308,8 @@
     "douban_durations": "154分钟",
     "weighted_score": 92.0,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.396938"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.450964"
   },
   {
     "id": 96,
@@ -4333,7 +4333,7 @@
     "douban_id": "36154853",
     "douban_url": "https://movie.douban.com/subject/36154853/",
     "douban_score": 8.9,
-    "douban_vote_count": 1252761,
+    "douban_vote_count": 1254794,
     "douban_title": "好东西",
     "douban_genre": "剧情, 爱情",
     "douban_director": "邵艺辉",
@@ -4366,8 +4366,8 @@
     "douban_durations": "123分钟",
     "weighted_score": 92.0,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.396702"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.450604"
   },
   {
     "id": 88,
@@ -4391,7 +4391,7 @@
     "douban_id": "4860078",
     "douban_url": "https://movie.douban.com/subject/4860078/",
     "douban_score": 9.2,
-    "douban_vote_count": 92150,
+    "douban_vote_count": 92324,
     "douban_title": "无间道(正序版)",
     "douban_genre": "剧情, 犯罪",
     "douban_director": "刘伟强, 麦兆辉",
@@ -4424,11 +4424,11 @@
     "douban_durations": "315分钟",
     "weighted_score": 92.0,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.396550"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.450382"
   },
   {
-    "id": 75,
+    "id": 74,
     "slug": "douban-1959195",
     "rt_url": "",
     "title": "Hachiko",
@@ -4449,7 +4449,7 @@
     "douban_id": "1959195",
     "douban_url": "https://movie.douban.com/subject/1959195/",
     "douban_score": 9.2,
-    "douban_vote_count": 223956,
+    "douban_vote_count": 224273,
     "douban_title": "忠犬八公物语",
     "douban_genre": "剧情",
     "douban_director": "神山征二郎",
@@ -4477,13 +4477,13 @@
         "user": "匡美好"
       }
     ],
-    "douban_rank": 75,
+    "douban_rank": 74,
     "douban_countries": "日本",
     "douban_durations": "107 分钟",
     "weighted_score": 92.0,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.396286"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.449999"
   },
   {
     "id": 212,
@@ -4507,7 +4507,7 @@
     "douban_id": "1307766",
     "douban_url": "https://movie.douban.com/subject/1307766/",
     "douban_score": 8.8,
-    "douban_vote_count": 157835,
+    "douban_vote_count": 158258,
     "douban_title": "那山那人那狗",
     "douban_genre": "剧情, 家庭",
     "douban_director": "霍建起",
@@ -4540,8 +4540,8 @@
     "douban_durations": "93分钟",
     "weighted_score": 91.9,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.399075"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.454030"
   },
   {
     "id": 137,
@@ -4565,7 +4565,7 @@
     "douban_id": "27010768",
     "douban_url": "https://movie.douban.com/subject/27010768/",
     "douban_score": 8.8,
-    "douban_vote_count": 1578651,
+    "douban_vote_count": 1580897,
     "douban_title": "寄生虫",
     "douban_genre": "剧情",
     "douban_director": "奉俊昊",
@@ -4598,8 +4598,8 @@
     "douban_durations": "132分钟",
     "weighted_score": 91.9,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.397520"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.451795"
   },
   {
     "id": 77,
@@ -4623,7 +4623,7 @@
     "douban_id": "1292337",
     "douban_url": "https://movie.douban.com/subject/1292337/",
     "douban_score": 9.1,
-    "douban_vote_count": 381809,
+    "douban_vote_count": 382297,
     "douban_title": "无人知晓",
     "douban_genre": "剧情",
     "douban_director": "是枝裕和",
@@ -4656,8 +4656,8 @@
     "douban_durations": "141分钟",
     "weighted_score": 91.9,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.396322"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.450083"
   },
   {
     "id": 69,
@@ -4681,7 +4681,7 @@
     "douban_id": "6985810",
     "douban_url": "https://movie.douban.com/subject/6985810/",
     "douban_score": 9.1,
-    "douban_vote_count": 483881,
+    "douban_vote_count": 484650,
     "douban_title": "狩猎",
     "douban_genre": "剧情",
     "douban_director": "托马斯·温特伯格",
@@ -4714,8 +4714,8 @@
     "douban_durations": "115分钟, 110分钟",
     "weighted_score": 91.9,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.396176"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.449862"
   },
   {
     "id": 56,
@@ -4739,7 +4739,7 @@
     "douban_id": "1305487",
     "douban_url": "https://movie.douban.com/subject/1305487/",
     "douban_score": 9.1,
-    "douban_vote_count": 1238870,
+    "douban_vote_count": 1240964,
     "douban_title": "猫鼠游戏",
     "douban_genre": "传记, 犯罪, 剧情",
     "douban_director": "史蒂文·斯皮尔伯格",
@@ -4772,8 +4772,8 @@
     "douban_durations": "141 分钟",
     "weighted_score": 91.9,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.395938"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.449483"
   },
   {
     "id": 208,
@@ -4797,7 +4797,7 @@
     "douban_id": "27622447",
     "douban_url": "https://movie.douban.com/subject/27622447/",
     "douban_score": 8.7,
-    "douban_vote_count": 910338,
+    "douban_vote_count": 911070,
     "douban_title": "小偷家族",
     "douban_genre": "剧情, 犯罪, 家庭",
     "douban_director": "是枝裕和",
@@ -4830,8 +4830,8 @@
     "douban_durations": "117分钟(中国大陆), 121分钟",
     "weighted_score": 91.8,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.398990"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.453915"
   },
   {
     "id": 31,
@@ -4855,7 +4855,7 @@
     "douban_id": "1300267",
     "douban_url": "https://movie.douban.com/subject/1300267/",
     "douban_score": 9.3,
-    "douban_vote_count": 813961,
+    "douban_vote_count": 815391,
     "douban_title": "乱世佳人",
     "douban_genre": "剧情, 历史, 爱情, 战争",
     "douban_director": "维克多·弗莱明, 乔治·库克, 山姆·伍德",
@@ -4888,8 +4888,8 @@
     "douban_durations": "233分钟",
     "weighted_score": 91.8,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.395478"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.448733"
   },
   {
     "id": 128,
@@ -4913,7 +4913,7 @@
     "douban_id": "3072124",
     "douban_url": "https://movie.douban.com/subject/3072124/",
     "douban_score": 8.9,
-    "douban_vote_count": 479645,
+    "douban_vote_count": 480109,
     "douban_title": "玛丽和麦克斯",
     "douban_genre": "剧情, 喜剧, 动画",
     "douban_director": "亚当·艾略特",
@@ -4946,11 +4946,11 @@
     "douban_durations": "90分钟(中国大陆), 92分钟",
     "weighted_score": 91.7,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.397340"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.451543"
   },
   {
-    "id": 110,
+    "id": 112,
     "slug": "douban-1300299",
     "rt_url": "https://www.rottentomatoes.com/m/memories_of_murder_2003",
     "title": "Memories of Murder",
@@ -4971,7 +4971,7 @@
     "douban_id": "1300299",
     "douban_url": "https://movie.douban.com/subject/1300299/",
     "douban_score": 8.9,
-    "douban_vote_count": 858114,
+    "douban_vote_count": 859534,
     "douban_title": "杀人回忆",
     "douban_genre": "剧情, 动作, 犯罪, 悬疑, 惊悚",
     "douban_director": "奉俊昊",
@@ -4999,13 +4999,13 @@
         "user": "御宝林"
       }
     ],
-    "douban_rank": 110,
+    "douban_rank": 112,
     "douban_countries": "韩国",
     "douban_durations": "132分钟",
     "weighted_score": 91.7,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.396977"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.451084"
   },
   {
     "id": 90,
@@ -5029,7 +5029,7 @@
     "douban_id": "26656728",
     "douban_url": "https://movie.douban.com/subject/26656728/",
     "douban_score": 9.1,
-    "douban_vote_count": 234315,
+    "douban_vote_count": 235086,
     "douban_title": "泳者之心",
     "douban_genre": "剧情, 传记, 运动",
     "douban_director": "乔阿吉姆·罗恩尼",
@@ -5062,8 +5062,8 @@
     "douban_durations": "129分钟",
     "weighted_score": 91.6,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.396589"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.450439"
   },
   {
     "id": 155,
@@ -5087,7 +5087,7 @@
     "douban_id": "26615208",
     "douban_url": "https://movie.douban.com/subject/26615208/",
     "douban_score": 8.9,
-    "douban_vote_count": 283580,
+    "douban_vote_count": 284319,
     "douban_title": "隐藏人物",
     "douban_genre": "剧情, 传记, 历史",
     "douban_director": "西奥多·梅尔菲",
@@ -5120,8 +5120,8 @@
     "douban_durations": "127分钟",
     "weighted_score": 91.4,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.397857"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.452306"
   },
   {
     "id": 141,
@@ -5145,7 +5145,7 @@
     "douban_id": "1291875",
     "douban_url": "https://movie.douban.com/subject/1291875/",
     "douban_score": 8.8,
-    "douban_vote_count": 709429,
+    "douban_vote_count": 710256,
     "douban_title": "阳光灿烂的日子",
     "douban_genre": "剧情, 爱情",
     "douban_director": "姜文",
@@ -5178,8 +5178,8 @@
     "douban_durations": "134分钟(中国大陆), 138分钟(威尼斯电影节), 128分钟(DVD版), 140分钟(修复版), 225分钟(初剪版)",
     "weighted_score": 91.4,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.397595"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.451922"
   },
   {
     "id": 127,
@@ -5203,7 +5203,7 @@
     "douban_id": "1297052",
     "douban_url": "https://movie.douban.com/subject/1297052/",
     "douban_score": 8.9,
-    "douban_vote_count": 530911,
+    "douban_vote_count": 531458,
     "douban_title": "侧耳倾听",
     "douban_genre": "剧情, 爱情, 动画",
     "douban_director": "近藤喜文",
@@ -5236,11 +5236,11 @@
     "douban_durations": "111分钟",
     "weighted_score": 91.4,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.397307"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.451514"
   },
   {
-    "id": 117,
+    "id": 118,
     "slug": "douban-1291990",
     "rt_url": "https://www.rottentomatoes.com/m/before_sunset",
     "title": "Before Sunset",
@@ -5261,7 +5261,7 @@
     "douban_id": "1291990",
     "douban_url": "https://movie.douban.com/subject/1291990/",
     "douban_score": 8.9,
-    "douban_vote_count": 673173,
+    "douban_vote_count": 674343,
     "douban_title": "爱在日落黄昏时",
     "douban_genre": "剧情, 爱情",
     "douban_director": "理查德·林克莱特",
@@ -5289,13 +5289,13 @@
         "user": "荒也"
       }
     ],
-    "douban_rank": 117,
+    "douban_rank": 118,
     "douban_countries": "美国, 法国",
     "douban_durations": "80 分钟",
     "weighted_score": 91.4,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.397116"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.451256"
   },
   {
     "id": 6,
@@ -5319,7 +5319,7 @@
     "douban_id": "1292063",
     "douban_url": "https://movie.douban.com/subject/1292063/",
     "douban_score": 9.5,
-    "douban_vote_count": 1505708,
+    "douban_vote_count": 1507408,
     "douban_title": "美丽人生",
     "douban_genre": "剧情, 喜剧, 爱情, 战争",
     "douban_director": "罗伯托·贝尼尼",
@@ -5352,8 +5352,8 @@
     "douban_durations": "116分钟(国际版), 125分钟",
     "weighted_score": 91.4,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.394922"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.447995"
   },
   {
     "id": 30,
@@ -5377,7 +5377,7 @@
     "douban_id": "1291552",
     "douban_url": "https://movie.douban.com/subject/1291552/",
     "douban_score": 9.3,
-    "douban_vote_count": 928783,
+    "douban_vote_count": 930123,
     "douban_title": "指环王3：王者无敌",
     "douban_genre": "剧情, 动作, 奇幻, 冒险",
     "douban_director": "彼得·杰克逊",
@@ -5410,8 +5410,8 @@
     "douban_durations": "201分钟, 254分钟(加长版), 263分钟(蓝光加长版)",
     "weighted_score": 91.2,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.395460"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.448705"
   },
   {
     "id": 133,
@@ -5435,7 +5435,7 @@
     "douban_id": "1291822",
     "douban_url": "https://movie.douban.com/subject/1291822/",
     "douban_score": 8.9,
-    "douban_vote_count": 376124,
+    "douban_vote_count": 376737,
     "douban_title": "卢旺达饭店",
     "douban_genre": "剧情, 传记, 历史, 战争",
     "douban_director": "特瑞·乔治",
@@ -5468,11 +5468,11 @@
     "douban_durations": "121分钟",
     "weighted_score": 91.1,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.397441"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.451681"
   },
   {
-    "id": 195,
+    "id": 194,
     "slug": "douban-1418076",
     "rt_url": "",
     "title": "An Answer from Heaven",
@@ -5493,7 +5493,7 @@
     "douban_id": "1418076",
     "douban_url": "https://movie.douban.com/subject/1418076/",
     "douban_score": 9.1,
-    "douban_vote_count": 56905,
+    "douban_vote_count": 57030,
     "douban_title": "天堂回信",
     "douban_genre": "剧情, 儿童",
     "douban_director": "王君正",
@@ -5521,13 +5521,13 @@
         "user": "眼角的花朵"
       }
     ],
-    "douban_rank": 195,
+    "douban_rank": 194,
     "douban_countries": "中国大陆",
     "douban_durations": "88分钟",
     "weighted_score": 91.0,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.398693"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.453491"
   },
   {
     "id": 178,
@@ -5551,7 +5551,7 @@
     "douban_id": "10428501",
     "douban_url": "https://movie.douban.com/subject/10428501/",
     "douban_score": 9.1,
-    "douban_vote_count": 112741,
+    "douban_vote_count": 112933,
     "douban_title": "天鹰战士：最后的冲击",
     "douban_genre": "剧情, 科幻, 动画",
     "douban_director": "庵野秀明, 鹤卷和哉, 中山胜一, 前田真宏",
@@ -5584,8 +5584,8 @@
     "douban_durations": "153分钟(中国大陆), 155分钟",
     "weighted_score": 91.0,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.398321"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.453021"
   },
   {
     "id": 168,
@@ -5609,7 +5609,7 @@
     "douban_id": "1769507",
     "douban_url": "https://movie.douban.com/subject/1769507/",
     "douban_score": 9.1,
-    "douban_vote_count": 120108,
+    "douban_vote_count": 120357,
     "douban_title": "沉静如海",
     "douban_genre": "剧情, 爱情, 战争",
     "douban_director": "皮埃尔·布特龙",
@@ -5642,11 +5642,11 @@
     "douban_durations": "93分钟",
     "weighted_score": 91.0,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.398115"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.452714"
   },
   {
-    "id": 156,
+    "id": 154,
     "slug": "douban-1295873",
     "rt_url": "",
     "title": "Ladri di biciclette",
@@ -5663,11 +5663,11 @@
     "synopsis": "Unemployed Antonio is elated when he finally finds work hanging posters around war-torn Rome. However on his first day, his bicycle—essential to his work—gets stolen. His job is doomed unless he can find the thief. With the help of his son, Antonio combs the city, becoming desperate for justice.",
     "release_date": "1948-07-21",
     "runtime": "89 minutes",
-    "poster_url": "https://image.tmdb.org/t/p/w500/iPdVqIpmR3bRvOQJPrn4pr2KR3q.jpg",
+    "poster_url": "https://image.tmdb.org/t/p/w500/fGvWNHxCaYX4UgnByZXytPjZRzP.jpg",
     "douban_id": "1295873",
     "douban_url": "https://movie.douban.com/subject/1295873/",
     "douban_score": 9.1,
-    "douban_vote_count": 126268,
+    "douban_vote_count": 126539,
     "douban_title": "偷自行车的人",
     "douban_genre": "犯罪, 剧情",
     "douban_director": "维托里奥·德西卡",
@@ -5695,13 +5695,13 @@
         "user": "私享史"
       }
     ],
-    "douban_rank": 156,
+    "douban_rank": 154,
     "douban_countries": "意大利",
     "douban_durations": "89分钟, 80分钟(DVD)",
     "weighted_score": 91.0,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.397875"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.452278"
   },
   {
     "id": 138,
@@ -5725,7 +5725,7 @@
     "douban_id": "1291557",
     "douban_url": "https://movie.douban.com/subject/1291557/",
     "douban_score": 8.8,
-    "douban_vote_count": 828184,
+    "douban_vote_count": 829687,
     "douban_title": "花样年华",
     "douban_genre": "剧情, 爱情",
     "douban_director": "王家卫",
@@ -5758,11 +5758,11 @@
     "douban_durations": "103分钟(导演剪辑版), 98分钟",
     "weighted_score": 91.0,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.397541"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.451837"
   },
   {
-    "id": 136,
+    "id": 135,
     "slug": "douban-25964630",
     "rt_url": "",
     "title": "Black Mirror: White Christmas",
@@ -5783,7 +5783,7 @@
     "douban_id": "25964630",
     "douban_url": "https://movie.douban.com/subject/25964630/",
     "douban_score": 9.1,
-    "douban_vote_count": 140010,
+    "douban_vote_count": 140156,
     "douban_title": "黑镜：圣诞特别篇",
     "douban_genre": "剧情, 科幻, 惊悚",
     "douban_director": "卡尔·蒂贝茨",
@@ -5811,13 +5811,13 @@
         "user": "云薇薇儿"
       }
     ],
-    "douban_rank": 136,
+    "douban_rank": 135,
     "douban_countries": "英国",
     "douban_durations": "74分钟",
     "weighted_score": 91.0,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.397496"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.451734"
   },
   {
     "id": 95,
@@ -5841,7 +5841,7 @@
     "douban_id": "1308038",
     "douban_url": "https://movie.douban.com/subject/1308038/",
     "douban_score": 9.1,
-    "douban_vote_count": 118755,
+    "douban_vote_count": 119169,
     "douban_title": "牧马人",
     "douban_genre": "剧情, 爱情",
     "douban_director": "谢晋",
@@ -5874,8 +5874,8 @@
     "douban_durations": "99分钟",
     "weighted_score": 91.0,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.396682"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.450576"
   },
   {
     "id": 87,
@@ -5899,7 +5899,7 @@
     "douban_id": "1300894",
     "douban_url": "https://movie.douban.com/subject/1300894/",
     "douban_score": 9.1,
-    "douban_vote_count": 154910,
+    "douban_vote_count": 155225,
     "douban_title": "城南旧事",
     "douban_genre": "剧情",
     "douban_director": "吴贻弓",
@@ -5932,8 +5932,8 @@
     "douban_durations": "88分钟",
     "weighted_score": 91.0,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.396532"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.450356"
   },
   {
     "id": 65,
@@ -5957,7 +5957,7 @@
     "douban_id": "1294408",
     "douban_url": "https://movie.douban.com/subject/1294408/",
     "douban_score": 9.1,
-    "douban_vote_count": 697686,
+    "douban_vote_count": 698713,
     "douban_title": "音乐之声",
     "douban_genre": "剧情, 传记, 爱情, 歌舞",
     "douban_director": "罗伯特·怀斯",
@@ -5990,8 +5990,8 @@
     "douban_durations": "174分钟",
     "weighted_score": 91.0,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.396102"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.449734"
   },
   {
     "id": 57,
@@ -6015,7 +6015,7 @@
     "douban_id": "30170448",
     "douban_url": "https://movie.douban.com/subject/30170448/",
     "douban_score": 9.1,
-    "douban_vote_count": 1178820,
+    "douban_vote_count": 1180064,
     "douban_title": "何以为家",
     "douban_genre": "剧情",
     "douban_director": "娜丁·拉巴基",
@@ -6048,8 +6048,8 @@
     "douban_durations": "126分钟, 117分钟(中国大陆)",
     "weighted_score": 91.0,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.395956"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.449511"
   },
   {
     "id": 237,
@@ -6073,7 +6073,7 @@
     "douban_id": "35633650",
     "douban_url": "https://movie.douban.com/subject/35633650/",
     "douban_score": 8.7,
-    "douban_vote_count": 415323,
+    "douban_vote_count": 416130,
     "douban_title": "坠落的审判",
     "douban_genre": "剧情, 家庭",
     "douban_director": "茹斯汀·特里耶",
@@ -6106,8 +6106,8 @@
     "douban_durations": "151分钟",
     "weighted_score": 90.9,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.399604"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.454799"
   },
   {
     "id": 217,
@@ -6131,7 +6131,7 @@
     "douban_id": "1304447",
     "douban_url": "https://movie.douban.com/subject/1304447/",
     "douban_score": 8.7,
-    "douban_vote_count": 727196,
+    "douban_vote_count": 729138,
     "douban_title": "记忆碎片",
     "douban_genre": "犯罪, 剧情, 悬疑, 惊悚",
     "douban_director": "克里斯托弗·诺兰",
@@ -6164,8 +6164,8 @@
     "douban_durations": "114分钟",
     "weighted_score": 90.9,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.399178"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.454166"
   },
   {
     "id": 114,
@@ -6189,7 +6189,7 @@
     "douban_id": "1307528",
     "douban_url": "https://movie.douban.com/subject/1307528/",
     "douban_score": 9.0,
-    "douban_vote_count": 164335,
+    "douban_vote_count": 164581,
     "douban_title": "盲井",
     "douban_genre": "犯罪, 剧情",
     "douban_director": null,
@@ -6203,8 +6203,8 @@
     "douban_durations": null,
     "weighted_score": 90.9,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.397060"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.451142"
   },
   {
     "id": 111,
@@ -6228,7 +6228,7 @@
     "douban_id": "1310177",
     "douban_url": "https://movie.douban.com/subject/1310177/",
     "douban_score": 9.0,
-    "douban_vote_count": 301503,
+    "douban_vote_count": 302160,
     "douban_title": "东京教父",
     "douban_genre": "剧情, 喜剧, 动画",
     "douban_director": "今敏",
@@ -6261,8 +6261,8 @@
     "douban_durations": "92分钟",
     "weighted_score": 90.9,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.396996"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.451056"
   },
   {
     "id": 37,
@@ -6286,7 +6286,7 @@
     "douban_id": "36445098",
     "douban_url": "https://movie.douban.com/subject/36445098/",
     "douban_score": 9.3,
-    "douban_vote_count": 395932,
+    "douban_vote_count": 397584,
     "douban_title": "还有明天",
     "douban_genre": "剧情, 喜剧, 历史",
     "douban_director": "宝拉·柯特莱西",
@@ -6319,8 +6319,8 @@
     "douban_durations": "118分钟",
     "weighted_score": 90.9,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.395591"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.448938"
   },
   {
     "id": 241,
@@ -6344,7 +6344,7 @@
     "douban_id": "1309115",
     "douban_url": "https://movie.douban.com/subject/1309115/",
     "douban_score": 8.9,
-    "douban_vote_count": 138892,
+    "douban_vote_count": 139274,
     "douban_title": "帝国的毁灭",
     "douban_genre": "剧情, 传记, 历史, 战争",
     "douban_director": "奥利弗·希施比格尔",
@@ -6377,8 +6377,8 @@
     "douban_durations": "156分钟, 178分钟(加长版)",
     "weighted_score": 90.8,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.399692"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.454955"
   },
   {
     "id": 50,
@@ -6402,7 +6402,7 @@
     "douban_id": "1303021",
     "douban_url": "https://movie.douban.com/subject/1303021/",
     "douban_score": 9.2,
-    "douban_vote_count": 478064,
+    "douban_vote_count": 478808,
     "douban_title": "小鞋子",
     "douban_genre": "剧情, 儿童, 家庭",
     "douban_director": "马基德·马基迪",
@@ -6435,8 +6435,8 @@
     "douban_durations": "89分钟",
     "weighted_score": 90.8,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.395827"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.449310"
   },
   {
     "id": 38,
@@ -6460,7 +6460,7 @@
     "douban_id": "1291818",
     "douban_url": "https://movie.douban.com/subject/1291818/",
     "douban_score": 9.2,
-    "douban_vote_count": 745463,
+    "douban_vote_count": 746799,
     "douban_title": "饮食男女",
     "douban_genre": "剧情, 家庭",
     "douban_director": "李安",
@@ -6493,8 +6493,8 @@
     "douban_durations": "124分钟",
     "weighted_score": 90.8,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.395609"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.448967"
   },
   {
     "id": 10,
@@ -6518,7 +6518,7 @@
     "douban_id": "3541415",
     "douban_url": "https://movie.douban.com/subject/3541415/",
     "douban_score": 9.4,
-    "douban_vote_count": 2368824,
+    "douban_vote_count": 2371799,
     "douban_title": "盗梦空间",
     "douban_genre": "剧情, 科幻, 悬疑, 冒险",
     "douban_director": "克里斯托弗·诺兰",
@@ -6551,8 +6551,8 @@
     "douban_durations": "148分钟",
     "weighted_score": 90.7,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.395013"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.448115"
   },
   {
     "id": 239,
@@ -6576,7 +6576,7 @@
     "douban_id": "25724855",
     "douban_url": "https://movie.douban.com/subject/25724855/",
     "douban_score": 8.7,
-    "douban_vote_count": 405649,
+    "douban_vote_count": 405828,
     "douban_title": "房间",
     "douban_genre": "剧情, 家庭",
     "douban_director": "伦尼·阿伯拉罕森",
@@ -6609,8 +6609,8 @@
     "douban_durations": "118分钟",
     "weighted_score": 90.6,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.399651"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.454885"
   },
   {
     "id": 223,
@@ -6634,7 +6634,7 @@
     "douban_id": "24750126",
     "douban_url": "https://movie.douban.com/subject/24750126/",
     "douban_score": 8.7,
-    "douban_vote_count": 530557,
+    "douban_vote_count": 531147,
     "douban_title": "荒蛮故事",
     "douban_genre": "剧情, 喜剧, 犯罪",
     "douban_director": "达米安·斯兹弗隆",
@@ -6667,11 +6667,11 @@
     "douban_durations": "122分钟",
     "weighted_score": 90.6,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.399302"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.454348"
   },
   {
-    "id": 245,
+    "id": 246,
     "slug": "douban-1292925",
     "rt_url": "https://www.rottentomatoes.com/m/stand_by_me_1986",
     "title": "Stand by Me",
@@ -6692,7 +6692,7 @@
     "douban_id": "1292925",
     "douban_url": "https://movie.douban.com/subject/1292925/",
     "douban_score": 8.9,
-    "douban_vote_count": 133281,
+    "douban_vote_count": 133658,
     "douban_title": "伴我同行",
     "douban_genre": "剧情, 儿童, 冒险",
     "douban_director": "罗伯·莱纳",
@@ -6720,13 +6720,13 @@
         "user": "马克爱马克"
       }
     ],
-    "douban_rank": 245,
+    "douban_rank": 246,
     "douban_countries": "美国",
     "douban_durations": "89分钟",
     "weighted_score": 90.5,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.399773"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.455136"
   },
   {
     "id": 161,
@@ -6750,7 +6750,7 @@
     "douban_id": "1293237",
     "douban_url": "https://movie.douban.com/subject/1293237/",
     "douban_score": 9.1,
-    "douban_vote_count": 68925,
+    "douban_vote_count": 69041,
     "douban_title": "变脸",
     "douban_genre": "剧情",
     "douban_director": "吴天明",
@@ -6783,8 +6783,8 @@
     "douban_durations": "101分钟, 91分钟(美国)",
     "weighted_score": 90.4,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.397975"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.452524"
   },
   {
     "id": 146,
@@ -6808,7 +6808,7 @@
     "douban_id": "35593344",
     "douban_url": "https://movie.douban.com/subject/35593344/",
     "douban_score": 8.8,
-    "douban_vote_count": 853569,
+    "douban_vote_count": 854911,
     "douban_title": "奥本海默",
     "douban_genre": "剧情, 传记, 历史",
     "douban_director": "克里斯托弗·诺兰",
@@ -6841,8 +6841,8 @@
     "douban_durations": "180分钟",
     "weighted_score": 90.4,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.397685"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.452062"
   },
   {
     "id": 70,
@@ -6866,7 +6866,7 @@
     "douban_id": "1292262",
     "douban_url": "https://movie.douban.com/subject/1292262/",
     "douban_score": 9.1,
-    "douban_vote_count": 482767,
+    "douban_vote_count": 483408,
     "douban_title": "美国往事",
     "douban_genre": "犯罪, 剧情",
     "douban_director": "赛尔乔·莱昂内",
@@ -6899,8 +6899,8 @@
     "douban_durations": "229分钟(导演剪辑版), 251分钟(导演剪辑加长版)",
     "weighted_score": 90.4,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.396194"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.449890"
   },
   {
     "id": 204,
@@ -6924,7 +6924,7 @@
     "douban_id": "1292215",
     "douban_url": "https://movie.douban.com/subject/1292215/",
     "douban_score": 8.7,
-    "douban_vote_count": 1034454,
+    "douban_vote_count": 1035403,
     "douban_title": "天使爱美丽",
     "douban_genre": "剧情, 喜剧, 爱情",
     "douban_director": "让-皮埃尔·热内",
@@ -6957,8 +6957,8 @@
     "douban_durations": "122分钟",
     "weighted_score": 90.3,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.398903"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.453777"
   },
   {
     "id": 85,
@@ -6982,7 +6982,7 @@
     "douban_id": "1303037",
     "douban_url": "https://movie.douban.com/subject/1303037/",
     "douban_score": 9.0,
-    "douban_vote_count": 447112,
+    "douban_vote_count": 448072,
     "douban_title": "喜宴",
     "douban_genre": "剧情, 喜剧, 爱情, 同性, 家庭",
     "douban_director": "李安",
@@ -7015,8 +7015,8 @@
     "douban_durations": "108分钟",
     "weighted_score": 90.3,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.396496"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.450302"
   },
   {
     "id": 218,
@@ -7040,7 +7040,7 @@
     "douban_id": "26683421",
     "douban_url": "https://movie.douban.com/subject/26683421/",
     "douban_score": 8.8,
-    "douban_vote_count": 266266,
+    "douban_vote_count": 266962,
     "douban_title": "特工",
     "douban_genre": "剧情",
     "douban_director": "尹钟彬",
@@ -7073,11 +7073,11 @@
     "douban_durations": "137分钟",
     "weighted_score": 90.1,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.399198"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.454202"
   },
   {
-    "id": 194,
+    "id": 195,
     "slug": "douban-1307394",
     "rt_url": "https://www.rottentomatoes.com/m/millennium_actress_2001",
     "title": "Millennium Actress",
@@ -7098,7 +7098,7 @@
     "douban_id": "1307394",
     "douban_url": "https://movie.douban.com/subject/1307394/",
     "douban_score": 8.8,
-    "douban_vote_count": 327266,
+    "douban_vote_count": 327824,
     "douban_title": "千年女优",
     "douban_genre": "动画, 剧情, 爱情",
     "douban_director": "今敏",
@@ -7126,16 +7126,16 @@
         "user": "寂地"
       }
     ],
-    "douban_rank": 194,
+    "douban_rank": 195,
     "douban_countries": "日本",
     "douban_durations": "87 分钟",
     "weighted_score": 90.1,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.398672"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.453519"
   },
   {
-    "id": 172,
+    "id": 173,
     "slug": "douban-1793929",
     "rt_url": "https://www.rottentomatoes.com/m/dallas_buyers_club",
     "title": "Dallas Buyers Club",
@@ -7156,7 +7156,7 @@
     "douban_id": "1793929",
     "douban_url": "https://movie.douban.com/subject/1793929/",
     "douban_score": 8.8,
-    "douban_vote_count": 517189,
+    "douban_vote_count": 517820,
     "douban_title": "达拉斯买家俱乐部",
     "douban_genre": "剧情, 传记, 同性",
     "douban_director": "让-马克·瓦雷",
@@ -7184,13 +7184,13 @@
         "user": "同志亦凡人中文站"
       }
     ],
-    "douban_rank": 172,
+    "douban_rank": 173,
     "douban_countries": "美国",
     "douban_durations": "117分钟",
     "weighted_score": 90.1,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.398205"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.452881"
   },
   {
     "id": 152,
@@ -7214,7 +7214,7 @@
     "douban_id": "1787291",
     "douban_url": "https://movie.douban.com/subject/1787291/",
     "douban_score": 8.8,
-    "douban_vote_count": 786900,
+    "douban_vote_count": 787566,
     "douban_title": "被嫌弃的松子的一生",
     "douban_genre": "剧情, 歌舞",
     "douban_director": "中岛哲也",
@@ -7247,8 +7247,8 @@
     "douban_durations": "130 分钟",
     "weighted_score": 90.1,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.397797"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.452225"
   },
   {
     "id": 199,
@@ -7272,7 +7272,7 @@
     "douban_id": "1292370",
     "douban_url": "https://movie.douban.com/subject/1292370/",
     "douban_score": 8.7,
-    "douban_vote_count": 1136099,
+    "douban_vote_count": 1137010,
     "douban_title": "剪刀手爱德华",
     "douban_genre": "剧情, 爱情, 奇幻",
     "douban_director": "蒂姆·波顿",
@@ -7305,11 +7305,11 @@
     "douban_durations": "105分钟",
     "weighted_score": 90.0,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.398796"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.453637"
   },
   {
-    "id": 173,
+    "id": 172,
     "slug": "douban-1296218",
     "rt_url": "https://www.rottentomatoes.com/m/the_spring_festival",
     "title": "The Spring Festival",
@@ -7330,7 +7330,7 @@
     "douban_id": "1296218",
     "douban_url": "https://movie.douban.com/subject/1296218/",
     "douban_score": 9.0,
-    "douban_vote_count": 87236,
+    "douban_vote_count": 87499,
     "douban_title": "过年",
     "douban_genre": "剧情, 家庭",
     "douban_director": "黄健中",
@@ -7358,16 +7358,16 @@
         "user": "哪吒男"
       }
     ],
-    "douban_rank": 173,
+    "douban_rank": 172,
     "douban_countries": "中国大陆",
     "douban_durations": "101分钟",
     "weighted_score": 90.0,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.398225"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.452851"
   },
   {
-    "id": 170,
+    "id": 169,
     "slug": "douban-21359690",
     "rt_url": "https://www.rottentomatoes.com/m/boonie_bears_iii",
     "title": "Boonie Bears: Homeward Journey",
@@ -7388,7 +7388,7 @@
     "douban_id": "21359690",
     "douban_url": "https://movie.douban.com/subject/21359690/",
     "douban_score": 9.0,
-    "douban_vote_count": 88079,
+    "douban_vote_count": 88630,
     "douban_title": "熊出没之过年",
     "douban_genre": "剧情, 儿童, 喜剧, 动画, 冒险, 家庭",
     "douban_director": "丁亮",
@@ -7416,16 +7416,16 @@
         "user": "奈何桥de流浪猫"
       }
     ],
-    "douban_rank": 170,
+    "douban_rank": 169,
     "douban_countries": "中国大陆",
     "douban_durations": "68分钟",
     "weighted_score": 90.0,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.398166"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.452751"
   },
   {
-    "id": 167,
+    "id": 165,
     "slug": "douban-37116612",
     "rt_url": "https://www.rottentomatoes.com/m/the_world_of_love",
     "title": "The World of Love",
@@ -7446,7 +7446,7 @@
     "douban_id": "37116612",
     "douban_url": "https://movie.douban.com/subject/37116612/",
     "douban_score": 9.0,
-    "douban_vote_count": 164355,
+    "douban_vote_count": 166774,
     "douban_title": "世界的主人",
     "douban_genre": "剧情",
     "douban_director": "尹佳恩",
@@ -7474,16 +7474,16 @@
         "user": "oak"
       }
     ],
-    "douban_rank": 167,
+    "douban_rank": 165,
     "douban_countries": "韩国",
     "douban_durations": "119分钟",
     "weighted_score": 90.0,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.398097"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.452633"
   },
   {
-    "id": 151,
+    "id": 149,
     "slug": "douban-5908478",
     "rt_url": "",
     "title": "Late Blossom",
@@ -7504,7 +7504,7 @@
     "douban_id": "5908478",
     "douban_url": "https://movie.douban.com/subject/5908478/",
     "douban_score": 9.0,
-    "douban_vote_count": 177412,
+    "douban_vote_count": 177537,
     "douban_title": "我爱你",
     "douban_genre": "剧情, 爱情",
     "douban_director": "秋昌民",
@@ -7532,16 +7532,16 @@
         "user": "popon pop"
       }
     ],
-    "douban_rank": 151,
+    "douban_rank": 149,
     "douban_countries": "韩国",
     "douban_durations": "118分钟",
     "weighted_score": 90.0,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.397779"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.452144"
   },
   {
-    "id": 132,
+    "id": 131,
     "slug": "douban-1305261",
     "rt_url": "",
     "title": "The Terrorist",
@@ -7562,7 +7562,7 @@
     "douban_id": "1305261",
     "douban_url": "https://movie.douban.com/subject/1305261/",
     "douban_score": 9.0,
-    "douban_vote_count": 116227,
+    "douban_vote_count": 116808,
     "douban_title": "恐怖分子",
     "douban_genre": "剧情, 犯罪",
     "douban_director": "杨德昌",
@@ -7590,13 +7590,13 @@
         "user": "翻滚吧！蛋堡"
       }
     ],
-    "douban_rank": 132,
+    "douban_rank": 131,
     "douban_countries": "中国台湾",
     "douban_durations": "109 分钟",
     "weighted_score": 90.0,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.397421"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.451625"
   },
   {
     "id": 78,
@@ -7620,7 +7620,7 @@
     "douban_id": "26387939",
     "douban_url": "https://movie.douban.com/subject/26387939/",
     "douban_score": 9.0,
-    "douban_vote_count": 1775429,
+    "douban_vote_count": 1777520,
     "douban_title": "摔跤吧！爸爸",
     "douban_genre": "剧情, 传记, 运动, 家庭",
     "douban_director": "涅提·蒂瓦里",
@@ -7653,8 +7653,8 @@
     "douban_durations": "161分钟(印度), 140分钟(中国大陆)",
     "weighted_score": 90.0,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.396357"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.450109"
   },
   {
     "id": 101,
@@ -7678,7 +7678,7 @@
     "douban_id": "1305164",
     "douban_url": "https://movie.douban.com/subject/1305164/",
     "douban_score": 8.9,
-    "douban_vote_count": 690714,
+    "douban_vote_count": 691942,
     "douban_title": "甜蜜蜜",
     "douban_genre": "剧情, 爱情",
     "douban_director": "陈可辛",
@@ -7711,8 +7711,8 @@
     "douban_durations": "118分钟(中国大陆), 116分钟(台湾)",
     "weighted_score": 89.9,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.396799"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.450744"
   },
   {
     "id": 166,
@@ -7736,7 +7736,7 @@
     "douban_id": "25938803",
     "douban_url": "https://movie.douban.com/subject/25938803/",
     "douban_score": 9.0,
-    "douban_vote_count": 166390,
+    "douban_vote_count": 166708,
     "douban_title": "莫娣",
     "douban_genre": "剧情, 传记, 爱情",
     "douban_director": "艾斯林·沃什",
@@ -7769,8 +7769,8 @@
     "douban_durations": "115分钟",
     "weighted_score": 89.7,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.398079"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.452662"
   },
   {
     "id": 43,
@@ -7794,7 +7794,7 @@
     "douban_id": "1291548",
     "douban_url": "https://movie.douban.com/subject/1291548/",
     "douban_score": 9.2,
-    "douban_vote_count": 907220,
+    "douban_vote_count": 908900,
     "douban_title": "死亡诗社",
     "douban_genre": "剧情",
     "douban_director": "彼得·威尔",
@@ -7827,8 +7827,8 @@
     "douban_durations": "128 分钟",
     "weighted_score": 89.6,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.395701"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.449106"
   },
   {
     "id": 210,
@@ -7852,7 +7852,7 @@
     "douban_id": "6981153",
     "douban_url": "https://movie.douban.com/subject/6981153/",
     "douban_score": 8.8,
-    "douban_vote_count": 291201,
+    "douban_vote_count": 291526,
     "douban_title": "爱尔兰人",
     "douban_genre": "剧情, 传记, 犯罪",
     "douban_director": "马丁·斯科塞斯",
@@ -7885,8 +7885,8 @@
     "douban_durations": "209分钟",
     "weighted_score": 89.5,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.399033"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.453972"
   },
   {
     "id": 147,
@@ -7910,7 +7910,7 @@
     "douban_id": "26799731",
     "douban_url": "https://movie.douban.com/subject/26799731/",
     "douban_score": 8.8,
-    "douban_vote_count": 844687,
+    "douban_vote_count": 845924,
     "douban_title": "请以你的名字呼唤我",
     "douban_genre": "剧情, 爱情, 同性",
     "douban_director": "卢卡·瓜达尼诺",
@@ -7943,11 +7943,11 @@
     "douban_durations": "132分钟",
     "weighted_score": 89.5,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.397702"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.452090"
   },
   {
-    "id": 135,
+    "id": 136,
     "slug": "douban-1291999",
     "rt_url": "https://www.rottentomatoes.com/m/chungking_express",
     "title": "Chungking Express",
@@ -7968,7 +7968,7 @@
     "douban_id": "1291999",
     "douban_url": "https://movie.douban.com/subject/1291999/",
     "douban_score": 8.8,
-    "douban_vote_count": 941618,
+    "douban_vote_count": 942823,
     "douban_title": "重庆森林",
     "douban_genre": "剧情, 爱情",
     "douban_director": "王家卫",
@@ -7996,13 +7996,13 @@
         "user": "根"
       }
     ],
-    "douban_rank": 135,
+    "douban_rank": 136,
     "douban_countries": "中国香港",
     "douban_durations": "102分钟, 111分钟(台湾版DVD)",
     "weighted_score": 89.5,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.397478"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.451766"
   },
   {
     "id": 72,
@@ -8026,7 +8026,7 @@
     "douban_id": "1395091",
     "douban_url": "https://movie.douban.com/subject/1395091/",
     "douban_score": 9.1,
-    "douban_vote_count": 439631,
+    "douban_vote_count": 440580,
     "douban_title": "未麻的部屋",
     "douban_genre": "剧情, 犯罪, 动画, 悬疑, 惊悚",
     "douban_director": "今敏",
@@ -8059,8 +8059,8 @@
     "douban_durations": "81分钟",
     "weighted_score": 89.5,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.396231"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.449945"
   },
   {
     "id": 21,
@@ -8084,7 +8084,7 @@
     "douban_id": "1293172",
     "douban_url": "https://movie.douban.com/subject/1293172/",
     "douban_score": 9.3,
-    "douban_vote_count": 1050132,
+    "douban_vote_count": 1051559,
     "douban_title": "末代皇帝",
     "douban_genre": "剧情, 传记, 历史",
     "douban_director": "贝纳尔多·贝托鲁奇",
@@ -8117,11 +8117,11 @@
     "douban_durations": "163分钟, 218分钟(加长版)",
     "weighted_score": 89.4,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.395240"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.448434"
   },
   {
-    "id": 124,
+    "id": 125,
     "slug": "douban-26628357",
     "rt_url": "https://www.rottentomatoes.com/m/a_man_called_ove",
     "title": "A Man Called Ove",
@@ -8142,7 +8142,7 @@
     "douban_id": "26628357",
     "douban_url": "https://movie.douban.com/subject/26628357/",
     "douban_score": 8.9,
-    "douban_vote_count": 585453,
+    "douban_vote_count": 586566,
     "douban_title": "一个叫欧维的男人决定去死",
     "douban_genre": "剧情",
     "douban_director": "汉内斯·赫尔姆",
@@ -8170,13 +8170,13 @@
         "user": "我对你的无语简直能沉默整个宇宙"
       }
     ],
-    "douban_rank": 124,
+    "douban_rank": 125,
     "douban_countries": "瑞典",
     "douban_durations": "116分钟",
     "weighted_score": 89.3,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.397249"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.451451"
   },
   {
     "id": 104,
@@ -8200,7 +8200,7 @@
     "douban_id": "11525673",
     "douban_url": "https://movie.douban.com/subject/11525673/",
     "douban_score": 8.9,
-    "douban_vote_count": 1107405,
+    "douban_vote_count": 1108924,
     "douban_title": "布达佩斯大饭店",
     "douban_genre": "剧情, 喜剧, 冒险",
     "douban_director": "韦斯·安德森",
@@ -8233,8 +8233,8 @@
     "douban_durations": "99分钟",
     "weighted_score": 89.3,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.396862"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.450849"
   },
   {
     "id": 219,
@@ -8258,7 +8258,7 @@
     "douban_id": "1309016",
     "douban_url": "https://movie.douban.com/subject/1309016/",
     "douban_score": 8.8,
-    "douban_vote_count": 261003,
+    "douban_vote_count": 261315,
     "douban_title": "百万美元宝贝",
     "douban_genre": "剧情, 运动",
     "douban_director": "克林特·伊斯特伍德",
@@ -8291,11 +8291,11 @@
     "douban_durations": "132分钟",
     "weighted_score": 89.2,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.399221"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.454230"
   },
   {
-    "id": 175,
+    "id": 176,
     "slug": "douban-10808442",
     "rt_url": "https://www.rottentomatoes.com/m/before_midnight_2013",
     "title": "Before Midnight",
@@ -8316,7 +8316,7 @@
     "douban_id": "10808442",
     "douban_url": "https://movie.douban.com/subject/10808442/",
     "douban_score": 8.8,
-    "douban_vote_count": 489835,
+    "douban_vote_count": 490860,
     "douban_title": "爱在午夜降临前",
     "douban_genre": "剧情, 爱情",
     "douban_director": "理查德·林克莱特",
@@ -8344,16 +8344,16 @@
         "user": "小捌"
       }
     ],
-    "douban_rank": 175,
+    "douban_rank": 176,
     "douban_countries": "美国, 希腊",
     "douban_durations": "109分钟",
     "weighted_score": 89.2,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.398262"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.452966"
   },
   {
-    "id": 157,
+    "id": 158,
     "slug": "douban-10463953",
     "rt_url": "https://www.rottentomatoes.com/m/the_imitation_game",
     "title": "The Imitation Game",
@@ -8374,7 +8374,7 @@
     "douban_id": "10463953",
     "douban_url": "https://movie.douban.com/subject/10463953/",
     "douban_score": 8.8,
-    "douban_vote_count": 733436,
+    "douban_vote_count": 734288,
     "douban_title": "模仿游戏",
     "douban_genre": "剧情, 传记, 战争, 同性",
     "douban_director": "莫滕·泰杜姆",
@@ -8402,16 +8402,16 @@
         "user": "米粒"
       }
     ],
-    "douban_rank": 157,
+    "douban_rank": 158,
     "douban_countries": "英国, 美国",
     "douban_durations": "114分钟",
     "weighted_score": 89.2,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.397894"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.452439"
   },
   {
-    "id": 144,
+    "id": 142,
     "slug": "douban-1306664",
     "rt_url": "https://www.rottentomatoes.com/m/jsa-joint-security-area-aka-gongdong-gyeongbi-guyeok",
     "title": "Joint Security Area",
@@ -8432,7 +8432,7 @@
     "douban_id": "1306664",
     "douban_url": "https://movie.douban.com/subject/1306664/",
     "douban_score": 9.0,
-    "douban_vote_count": 187680,
+    "douban_vote_count": 188849,
     "douban_title": "共同警备区",
     "douban_genre": "剧情, 战争",
     "douban_director": "朴赞郁",
@@ -8460,13 +8460,13 @@
         "user": "Ocap"
       }
     ],
-    "douban_rank": 144,
+    "douban_rank": 142,
     "douban_countries": "韩国",
     "douban_durations": "110分钟",
     "weighted_score": 89.1,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.397650"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.451951"
   },
   {
     "id": 89,
@@ -8490,7 +8490,7 @@
     "douban_id": "25814705",
     "douban_url": "https://movie.douban.com/subject/25814705/",
     "douban_score": 9.0,
-    "douban_vote_count": 483675,
+    "douban_vote_count": 484239,
     "douban_title": "小森林 夏秋篇",
     "douban_genre": "剧情",
     "douban_director": "森淳一",
@@ -8523,8 +8523,8 @@
     "douban_durations": "111分钟",
     "weighted_score": 89.1,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.396570"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.450411"
   },
   {
     "id": 82,
@@ -8548,7 +8548,7 @@
     "douban_id": "1292000",
     "douban_url": "https://movie.douban.com/subject/1292000/",
     "douban_score": 9.0,
-    "douban_vote_count": 1000115,
+    "douban_vote_count": 1001665,
     "douban_title": "搏击俱乐部",
     "douban_genre": "剧情, 动作, 悬疑, 惊悚",
     "douban_director": "大卫·芬奇",
@@ -8581,8 +8581,8 @@
     "douban_durations": "139 分钟",
     "weighted_score": 89.1,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.396432"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.450219"
   },
   {
     "id": 228,
@@ -8606,7 +8606,7 @@
     "douban_id": "1300572",
     "douban_url": "https://movie.douban.com/subject/1300572/",
     "douban_score": 8.9,
-    "douban_vote_count": 85190,
+    "douban_vote_count": 85488,
     "douban_title": "童年往事",
     "douban_genre": "剧情, 传记, 家庭",
     "douban_director": "侯孝贤",
@@ -8639,8 +8639,8 @@
     "douban_durations": "137分钟",
     "weighted_score": 89.0,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.399421"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.454509"
   },
   {
     "id": 189,
@@ -8664,7 +8664,7 @@
     "douban_id": "6393127",
     "douban_url": "https://movie.douban.com/subject/6393127/",
     "douban_score": 8.9,
-    "douban_vote_count": 111815,
+    "douban_vote_count": 111935,
     "douban_title": "赛德克·巴莱(下)",
     "douban_genre": "剧情, 历史, 战争",
     "douban_director": "魏德圣",
@@ -8697,8 +8697,8 @@
     "douban_durations": "132分钟",
     "weighted_score": 89.0,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.398556"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.453338"
   },
   {
     "id": 177,
@@ -8722,7 +8722,7 @@
     "douban_id": "10450409",
     "douban_url": "https://movie.douban.com/subject/10450409/",
     "douban_score": 8.9,
-    "douban_vote_count": 128737,
+    "douban_vote_count": 128879,
     "douban_title": "赛德克·巴莱(上)",
     "douban_genre": "剧情, 历史, 战争",
     "douban_director": "魏德圣",
@@ -8755,8 +8755,8 @@
     "douban_durations": "144分钟",
     "weighted_score": 89.0,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.398300"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.452993"
   },
   {
     "id": 122,
@@ -8780,7 +8780,7 @@
     "douban_id": "10777687",
     "douban_url": "https://movie.douban.com/subject/10777687/",
     "douban_score": 8.9,
-    "douban_vote_count": 633261,
+    "douban_vote_count": 633903,
     "douban_title": "7号房的礼物",
     "douban_genre": "剧情, 喜剧, 家庭",
     "douban_director": "李焕京",
@@ -8813,8 +8813,8 @@
     "douban_durations": "127分钟",
     "weighted_score": 89.0,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.397211"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.451366"
   },
   {
     "id": 121,
@@ -8838,7 +8838,7 @@
     "douban_id": "1308857",
     "douban_url": "https://movie.douban.com/subject/1308857/",
     "douban_score": 8.9,
-    "douban_vote_count": 354870,
+    "douban_vote_count": 355307,
     "douban_title": "可可西里",
     "douban_genre": "剧情, 犯罪",
     "douban_director": "陆川",
@@ -8871,8 +8871,8 @@
     "douban_durations": "85分钟(中国大陆), 90分钟(美国), 98分钟(阿根廷)",
     "weighted_score": 89.0,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.397192"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.451339"
   },
   {
     "id": 99,
@@ -8889,14 +8889,14 @@
     "writers": null,
     "cast": "Miho Nakayama, Etsushi Toyokawa, Miki Sakai, Takashi Kashiwabara, Bunjaku Han, Katsuyuki Shinohara, Mariko Kaga, Keiichi Suzuki",
     "critics_consensus": null,
-    "synopsis": "Hiroko attends the memorial service of her fiancé, Itsuki Fujii, who died in a mountain-climbing incident. Although Itsuki's mother says that their old house is gone, Hiroko records the address listed under his name in his yearbook and sends him a letter. Surprisingly, she receives a reply, and discovers it came from his old classmate, a girl who also happens to be called Itsuki Fujii.",
+    "synopsis": "After losing her fiance in a fatal accident, Hiroko was devastated. She comes across his old school address and decides to write to him. But what happens when she receives a reply for her letter?",
     "release_date": "1995-03-25",
     "runtime": "117 minutes",
     "poster_url": "https://image.tmdb.org/t/p/w500/ux1pNQKM3MP2mdOENEXf41UU08b.jpg",
     "douban_id": "1292220",
     "douban_url": "https://movie.douban.com/subject/1292220/",
     "douban_score": 8.9,
-    "douban_vote_count": 1352907,
+    "douban_vote_count": 1355356,
     "douban_title": "情书",
     "douban_genre": "剧情, 爱情",
     "douban_director": "岩井俊二",
@@ -8929,8 +8929,8 @@
     "douban_durations": "117分钟",
     "weighted_score": 89.0,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.396760"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.450688"
   },
   {
     "id": 5,
@@ -8954,7 +8954,7 @@
     "douban_id": "1292720",
     "douban_url": "https://movie.douban.com/subject/1292720/",
     "douban_score": 9.5,
-    "douban_vote_count": 2469157,
+    "douban_vote_count": 2472058,
     "douban_title": "阿甘正传",
     "douban_genre": "剧情, 爱情",
     "douban_director": "罗伯特·泽米吉斯",
@@ -8987,11 +8987,11 @@
     "douban_durations": "142分钟",
     "weighted_score": 89.0,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.394898"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.447963"
   },
   {
-    "id": 159,
+    "id": 160,
     "slug": "douban-6307447",
     "rt_url": "https://www.rottentomatoes.com/m/django_unchained_2012",
     "title": "Django Unchained",
@@ -9012,7 +9012,7 @@
     "douban_id": "6307447",
     "douban_url": "https://movie.douban.com/subject/6307447/",
     "douban_score": 8.8,
-    "douban_vote_count": 711359,
+    "douban_vote_count": 712423,
     "douban_title": "被解救的姜戈",
     "douban_genre": "剧情, 动作, 西部, 冒险",
     "douban_director": "昆汀·塔伦蒂诺",
@@ -9040,16 +9040,16 @@
         "user": "cao"
       }
     ],
-    "douban_rank": 159,
+    "douban_rank": 160,
     "douban_countries": "美国",
     "douban_durations": "163分钟(中国大陆), 165分钟(美国)",
     "weighted_score": 88.9,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.397935"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.452496"
   },
   {
-    "id": 142,
+    "id": 143,
     "slug": "douban-1292223",
     "rt_url": "https://www.rottentomatoes.com/m/seven",
     "title": "Seven",
@@ -9070,7 +9070,7 @@
     "douban_id": "1292223",
     "douban_url": "https://movie.douban.com/subject/1292223/",
     "douban_score": 8.8,
-    "douban_vote_count": 1087226,
+    "douban_vote_count": 1088688,
     "douban_title": "七宗罪",
     "douban_genre": "剧情, 犯罪, 悬疑, 惊悚",
     "douban_director": "大卫·芬奇",
@@ -9098,13 +9098,13 @@
         "user": "某猪·坑坑洼洼"
       }
     ],
-    "douban_rank": 142,
+    "douban_rank": 143,
     "douban_countries": "美国",
     "douban_durations": "127分钟",
     "weighted_score": 88.9,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.397613"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.451979"
   },
   {
     "id": 113,
@@ -9128,7 +9128,7 @@
     "douban_id": "3395373",
     "douban_url": "https://movie.douban.com/subject/3395373/",
     "douban_score": 8.9,
-    "douban_vote_count": 835563,
+    "douban_vote_count": 836750,
     "douban_title": "蝙蝠侠：黑暗骑士崛起",
     "douban_genre": "剧情, 动作, 科幻, 犯罪, 惊悚",
     "douban_director": "克里斯托弗·诺兰",
@@ -9161,11 +9161,11 @@
     "douban_durations": "165分钟",
     "weighted_score": 88.7,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.397040"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.451113"
   },
   {
-    "id": 131,
+    "id": 132,
     "slug": "douban-4848115",
     "rt_url": "https://www.rottentomatoes.com/m/omae_umasoudana",
     "title": "Heart and Yummie",
@@ -9186,7 +9186,7 @@
     "douban_id": "4848115",
     "douban_url": "https://movie.douban.com/subject/4848115/",
     "douban_score": 8.9,
-    "douban_vote_count": 384471,
+    "douban_vote_count": 384964,
     "douban_title": "你看起来好像很好吃",
     "douban_genre": "剧情, 动画, 儿童",
     "douban_director": "藤森雅也",
@@ -9214,13 +9214,13 @@
         "user": "peggie"
       }
     ],
-    "douban_rank": 131,
+    "douban_rank": 132,
     "douban_countries": "日本",
     "douban_durations": "90分钟",
     "weighted_score": 88.6,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.397403"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.451653"
   },
   {
     "id": 8,
@@ -9244,7 +9244,7 @@
     "douban_id": "1295644",
     "douban_url": "https://movie.douban.com/subject/1295644/",
     "douban_score": 9.4,
-    "douban_vote_count": 2587473,
+    "douban_vote_count": 2589959,
     "douban_title": "这个杀手不太冷",
     "douban_genre": "剧情, 动作, 犯罪",
     "douban_director": "吕克·贝松",
@@ -9277,8 +9277,8 @@
     "douban_durations": "133分钟(中国大陆), 110分钟(剧场版)",
     "weighted_score": 88.6,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.394970"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.448057"
   },
   {
     "id": 222,
@@ -9302,7 +9302,7 @@
     "douban_id": "35689244",
     "douban_url": "https://movie.douban.com/subject/35689244/",
     "douban_score": 8.7,
-    "douban_vote_count": 551175,
+    "douban_vote_count": 552847,
     "douban_title": "F1：狂飙飞车",
     "douban_genre": "剧情, 动作, 运动",
     "douban_director": "约瑟夫·科辛斯基",
@@ -9335,11 +9335,11 @@
     "douban_durations": "156分钟",
     "weighted_score": 88.5,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.399281"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.454314"
   },
   {
-    "id": 112,
+    "id": 110,
     "slug": "douban-2567646",
     "rt_url": "https://www.rottentomatoes.com/m/evangelion_20_you_can_not_advance",
     "title": "Evangelion: 2.0 You Can (Not) Advance",
@@ -9360,7 +9360,7 @@
     "douban_id": "2567646",
     "douban_url": "https://movie.douban.com/subject/2567646/",
     "douban_score": 9.3,
-    "douban_vote_count": 102310,
+    "douban_vote_count": 102456,
     "douban_title": "福音战士新剧场版：破",
     "douban_genre": "剧情, 科幻, 动画",
     "douban_director": "庵野秀明, 摩砂雪, 鹤卷和哉",
@@ -9388,13 +9388,13 @@
         "user": "咖喱老人"
       }
     ],
-    "douban_rank": 112,
+    "douban_rank": 110,
     "douban_countries": "日本",
     "douban_durations": "108分钟, 112分钟",
     "weighted_score": 88.5,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.397019"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.451028"
   },
   {
     "id": 224,
@@ -9418,7 +9418,7 @@
     "douban_id": "1853621",
     "douban_url": "https://movie.douban.com/subject/1853621/",
     "douban_score": 8.7,
-    "douban_vote_count": 288952,
+    "douban_vote_count": 289829,
     "douban_title": "落叶归根",
     "douban_genre": "剧情, 喜剧",
     "douban_director": "张杨",
@@ -9451,8 +9451,8 @@
     "douban_durations": "110分钟(香港)",
     "weighted_score": 88.3,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.399324"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.454380"
   },
   {
     "id": 215,
@@ -9476,7 +9476,7 @@
     "douban_id": "1293929",
     "douban_url": "https://movie.douban.com/subject/1293929/",
     "douban_score": 8.8,
-    "douban_vote_count": 279716,
+    "douban_vote_count": 280324,
     "douban_title": "廊桥遗梦",
     "douban_genre": "剧情, 爱情",
     "douban_director": "克林特·伊斯特伍德",
@@ -9509,11 +9509,11 @@
     "douban_durations": "135分钟",
     "weighted_score": 88.3,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.399136"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.454111"
   },
   {
-    "id": 59,
+    "id": 60,
     "slug": "douban-1298624",
     "rt_url": "https://www.rottentomatoes.com/m/1042193-scent_of_a_woman",
     "title": "Scent of a Woman",
@@ -9534,7 +9534,7 @@
     "douban_id": "1298624",
     "douban_url": "https://movie.douban.com/subject/1298624/",
     "douban_score": 9.1,
-    "douban_vote_count": 1041751,
+    "douban_vote_count": 1043111,
     "douban_title": "闻香识女人",
     "douban_genre": "剧情",
     "douban_director": "马丁·布莱斯特",
@@ -9562,16 +9562,16 @@
         "user": "Q。"
       }
     ],
-    "douban_rank": 59,
+    "douban_rank": 60,
     "douban_countries": "美国",
     "douban_durations": "157 分钟",
     "weighted_score": 88.3,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.395993"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.449595"
   },
   {
-    "id": 231,
+    "id": 232,
     "slug": "douban-1291870",
     "rt_url": "https://www.rottentomatoes.com/m/rain_man",
     "title": "Rain Man",
@@ -9592,7 +9592,7 @@
     "douban_id": "1291870",
     "douban_url": "https://movie.douban.com/subject/1291870/",
     "douban_score": 8.7,
-    "douban_vote_count": 450847,
+    "douban_vote_count": 451266,
     "douban_title": "雨人",
     "douban_genre": "剧情",
     "douban_director": "巴瑞·莱文森",
@@ -9620,13 +9620,13 @@
         "user": "股神看不懂"
       }
     ],
-    "douban_rank": 231,
+    "douban_rank": 232,
     "douban_countries": "美国",
     "douban_durations": "133分钟",
     "weighted_score": 88.2,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.399482"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.454642"
   },
   {
     "id": 80,
@@ -9650,7 +9650,7 @@
     "douban_id": "1292679",
     "douban_url": "https://movie.douban.com/subject/1292679/",
     "douban_score": 9.0,
-    "douban_vote_count": 721805,
+    "douban_vote_count": 722614,
     "douban_title": "春光乍泄",
     "douban_genre": "剧情, 爱情, 同性",
     "douban_director": "王家卫",
@@ -9683,8 +9683,8 @@
     "douban_durations": "96分钟",
     "weighted_score": 88.2,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.396396"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.450166"
   },
   {
     "id": 73,
@@ -9708,7 +9708,7 @@
     "douban_id": "26752088",
     "douban_url": "https://movie.douban.com/subject/26752088/",
     "douban_score": 9.0,
-    "douban_vote_count": 2390868,
+    "douban_vote_count": 2393796,
     "douban_title": "我不是药神",
     "douban_genre": "剧情, 喜剧",
     "douban_director": "文牧野",
@@ -9741,11 +9741,11 @@
     "douban_durations": "117分钟",
     "weighted_score": 88.2,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.396250"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.449973"
   },
   {
-    "id": 119,
+    "id": 120,
     "slug": "douban-1297630",
     "rt_url": "https://www.rottentomatoes.com/m/sixth_sense",
     "title": "The Sixth Sense",
@@ -9766,7 +9766,7 @@
     "douban_id": "1297630",
     "douban_url": "https://movie.douban.com/subject/1297630/",
     "douban_score": 8.9,
-    "douban_vote_count": 655405,
+    "douban_vote_count": 656409,
     "douban_title": "第六感",
     "douban_genre": "剧情, 悬疑, 惊悚",
     "douban_director": "M·奈特·沙马兰",
@@ -9794,16 +9794,16 @@
         "user": "我们高处见"
       }
     ],
-    "douban_rank": 119,
+    "douban_rank": 120,
     "douban_countries": "美国",
     "douban_durations": "107分钟",
     "weighted_score": 88.1,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.397154"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.451312"
   },
   {
-    "id": 226,
+    "id": 227,
     "slug": "douban-1756073",
     "rt_url": "https://www.rottentomatoes.com/m/you_and_me",
     "title": "You and Me",
@@ -9824,7 +9824,7 @@
     "douban_id": "1756073",
     "douban_url": "https://movie.douban.com/subject/1756073/",
     "douban_score": 8.8,
-    "douban_vote_count": 131824,
+    "douban_vote_count": 131907,
     "douban_title": "我们俩",
     "douban_genre": "剧情",
     "douban_director": "马俪文",
@@ -9852,16 +9852,16 @@
         "user": "匡美好"
       }
     ],
-    "douban_rank": 226,
+    "douban_rank": 227,
     "douban_countries": "中国大陆",
     "douban_durations": "88分钟, 81分钟(公益版)",
     "weighted_score": 88.0,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.399378"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.454477"
   },
   {
-    "id": 186,
+    "id": 185,
     "slug": "douban-36328210",
     "rt_url": "",
     "title": "The Chinese Family",
@@ -9882,7 +9882,7 @@
     "douban_id": "36328210",
     "douban_url": "https://movie.douban.com/subject/36328210/",
     "douban_score": 8.8,
-    "douban_vote_count": 373618,
+    "douban_vote_count": 374492,
     "douban_title": "姥姥的外孙",
     "douban_genre": "剧情",
     "douban_director": "帕特·波尼蒂帕特",
@@ -9910,16 +9910,16 @@
         "user": "Grace"
       }
     ],
-    "douban_rank": 186,
+    "douban_rank": 185,
     "douban_countries": "泰国",
     "douban_durations": "127分钟",
     "weighted_score": 88.0,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.398495"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.453220"
   },
   {
-    "id": 169,
+    "id": 170,
     "slug": "douban-25895901",
     "rt_url": "https://www.rottentomatoes.com/m/our_little_sister",
     "title": "Our Little Sister",
@@ -9940,7 +9940,7 @@
     "douban_id": "25895901",
     "douban_url": "https://movie.douban.com/subject/25895901/",
     "douban_score": 8.8,
-    "douban_vote_count": 537567,
+    "douban_vote_count": 538423,
     "douban_title": "海街日记",
     "douban_genre": "剧情, 家庭",
     "douban_director": "是枝裕和",
@@ -9968,16 +9968,16 @@
         "user": "LeungChanXXX"
       }
     ],
-    "douban_rank": 169,
+    "douban_rank": 170,
     "douban_countries": "日本",
     "douban_durations": "127分钟",
     "weighted_score": 88.0,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.398148"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.452780"
   },
   {
-    "id": 165,
+    "id": 167,
     "slug": "douban-5989818",
     "rt_url": "https://www.rottentomatoes.com/m/to_the_forest_of_firefly_lights",
     "title": "To the Forest of Firefly Lights",
@@ -9998,7 +9998,7 @@
     "douban_id": "5989818",
     "douban_url": "https://movie.douban.com/subject/5989818/",
     "douban_score": 8.8,
-    "douban_vote_count": 626720,
+    "douban_vote_count": 627656,
     "douban_title": "萤火之森",
     "douban_genre": "剧情, 爱情, 动画, 奇幻",
     "douban_director": "大森贵弘",
@@ -10026,16 +10026,16 @@
         "user": "♠¾゛"
       }
     ],
-    "douban_rank": 165,
+    "douban_rank": 167,
     "douban_countries": "日本",
     "douban_durations": "45分钟",
     "weighted_score": 88.0,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.398061"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.452688"
   },
   {
-    "id": 149,
+    "id": 150,
     "slug": "douban-36587974",
     "rt_url": "https://www.rottentomatoes.com/m/like_a_rolling_stone_2024",
     "title": "Like a Rolling Stone",
@@ -10056,7 +10056,7 @@
     "douban_id": "36587974",
     "douban_url": "https://movie.douban.com/subject/36587974/",
     "douban_score": 8.8,
-    "douban_vote_count": 446383,
+    "douban_vote_count": 447347,
     "douban_title": "出走的决心",
     "douban_genre": "剧情, 家庭",
     "douban_director": "尹丽川 ",
@@ -10084,13 +10084,13 @@
         "user": "傻乐的猫"
       }
     ],
-    "douban_rank": 149,
+    "douban_rank": 150,
     "douban_countries": "中国大陆",
     "douban_durations": "106分钟",
     "weighted_score": 88.0,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.397741"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.452171"
   },
   {
     "id": 139,
@@ -10114,7 +10114,7 @@
     "douban_id": "1297518",
     "douban_url": "https://movie.douban.com/subject/1297518/",
     "douban_score": 8.8,
-    "douban_vote_count": 816974,
+    "douban_vote_count": 818054,
     "douban_title": "九品芝麻官",
     "douban_genre": "剧情, 喜剧, 古装",
     "douban_director": "王晶",
@@ -10147,8 +10147,8 @@
     "douban_durations": "108分钟",
     "weighted_score": 88.0,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.397559"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.451866"
   },
   {
     "id": 220,
@@ -10172,7 +10172,7 @@
     "douban_id": "1438652",
     "douban_url": "https://movie.douban.com/subject/1438652/",
     "douban_score": 8.7,
-    "douban_vote_count": 580927,
+    "douban_vote_count": 581926,
     "douban_title": "无耻混蛋",
     "douban_genre": "剧情, 犯罪",
     "douban_director": "昆汀·塔伦蒂诺",
@@ -10205,8 +10205,8 @@
     "douban_durations": "153分钟",
     "weighted_score": 87.9,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.399241"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.454257"
   },
   {
     "id": 207,
@@ -10230,7 +10230,7 @@
     "douban_id": "26611804",
     "douban_url": "https://movie.douban.com/subject/26611804/",
     "douban_score": 8.7,
-    "douban_vote_count": 938015,
+    "douban_vote_count": 939025,
     "douban_title": "三块广告牌",
     "douban_genre": "剧情, 犯罪",
     "douban_director": "马丁·麦克唐纳",
@@ -10263,8 +10263,8 @@
     "douban_durations": "115分钟",
     "weighted_score": 87.9,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.398969"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.453886"
   },
   {
     "id": 206,
@@ -10288,7 +10288,7 @@
     "douban_id": "1418200",
     "douban_url": "https://movie.douban.com/subject/1418200/",
     "douban_score": 8.7,
-    "douban_vote_count": 965984,
+    "douban_vote_count": 967921,
     "douban_title": "傲慢与偏见",
     "douban_genre": "剧情, 爱情",
     "douban_director": "乔·赖特",
@@ -10321,8 +10321,8 @@
     "douban_durations": "129 分钟, 135 分钟(加拿大)",
     "weighted_score": 87.9,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.398945"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.453854"
   },
   {
     "id": 209,
@@ -10346,7 +10346,7 @@
     "douban_id": "26325320",
     "douban_url": "https://movie.douban.com/subject/26325320/",
     "douban_score": 8.7,
-    "douban_vote_count": 876317,
+    "douban_vote_count": 877218,
     "douban_title": "血战钢锯岭",
     "douban_genre": "剧情, 传记, 历史, 战争",
     "douban_director": "梅尔·吉布森",
@@ -10379,11 +10379,11 @@
     "douban_durations": "139分钟(中国大陆), 140分钟(美国)",
     "weighted_score": 87.6,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.399012"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.453943"
   },
   {
-    "id": 229,
+    "id": 231,
     "slug": "douban-1292270",
     "rt_url": "https://www.rottentomatoes.com/m/requiem_for_a_dream",
     "title": "Requiem for a Dream",
@@ -10404,7 +10404,7 @@
     "douban_id": "1292270",
     "douban_url": "https://movie.douban.com/subject/1292270/",
     "douban_score": 8.8,
-    "douban_vote_count": 224834,
+    "douban_vote_count": 225083,
     "douban_title": "梦之安魂曲",
     "douban_genre": "剧情",
     "douban_director": "达伦·阿伦诺夫斯基",
@@ -10432,13 +10432,13 @@
         "user": "霍尔顿狐狸振作"
       }
     ],
-    "douban_rank": 229,
+    "douban_rank": 231,
     "douban_countries": "美国",
     "douban_durations": "102分钟",
     "weighted_score": 87.4,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.399442"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.454610"
   },
   {
     "id": 51,
@@ -10462,7 +10462,7 @@
     "douban_id": "1929463",
     "douban_url": "https://movie.douban.com/subject/1929463/",
     "douban_score": 9.1,
-    "douban_vote_count": 1511661,
+    "douban_vote_count": 1513155,
     "douban_title": "少年派的奇幻漂流",
     "douban_genre": "剧情, 奇幻, 冒险",
     "douban_director": "李安",
@@ -10495,8 +10495,8 @@
     "douban_durations": "127分钟",
     "weighted_score": 87.4,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.395845"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.449338"
   },
   {
     "id": 205,
@@ -10520,7 +10520,7 @@
     "douban_id": "27059130",
     "douban_url": "https://movie.douban.com/subject/27059130/",
     "douban_score": 8.7,
-    "douban_vote_count": 571799,
+    "douban_vote_count": 572704,
     "douban_title": "大佛普拉斯",
     "douban_genre": "剧情, 喜剧",
     "douban_director": "黄信尧",
@@ -10553,11 +10553,11 @@
     "douban_durations": "102分钟",
     "weighted_score": 87.3,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.398925"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.453807"
   },
   {
-    "id": 202,
+    "id": 203,
     "slug": "douban-21318488",
     "rt_url": "https://www.rottentomatoes.com/m/gone_girl",
     "title": "Gone Girl",
@@ -10578,7 +10578,7 @@
     "douban_id": "21318488",
     "douban_url": "https://movie.douban.com/subject/21318488/",
     "douban_score": 8.7,
-    "douban_vote_count": 1094192,
+    "douban_vote_count": 1095310,
     "douban_title": "消失的爱人",
     "douban_genre": "剧情, 犯罪, 悬疑, 惊悚",
     "douban_director": "大卫·芬奇",
@@ -10606,13 +10606,13 @@
         "user": "Wilkins"
       }
     ],
-    "douban_rank": 202,
+    "douban_rank": 203,
     "douban_countries": "美国",
     "douban_durations": "149分钟",
     "weighted_score": 87.3,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.398860"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.453748"
   },
   {
     "id": 130,
@@ -10636,7 +10636,7 @@
     "douban_id": "1300374",
     "douban_url": "https://movie.douban.com/subject/1300374/",
     "douban_score": 8.9,
-    "douban_vote_count": 398926,
+    "douban_vote_count": 399558,
     "douban_title": "绿里奇迹",
     "douban_genre": "犯罪, 剧情, 奇幻, 悬疑",
     "douban_director": "弗兰克·德拉邦特",
@@ -10669,17 +10669,17 @@
     "douban_durations": "189 分钟",
     "weighted_score": 87.2,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.397385"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.451599"
   },
   {
-    "id": 235,
+    "id": 234,
     "slug": "douban-10484041",
     "rt_url": "https://www.rottentomatoes.com/m/yokomichi_yonosuke",
     "title": "A Story of Yonosuke",
     "original_title": "A Story of Yonosuke",
     "year": 2013,
-    "rating": "NR",
+    "rating": "",
     "tomatometer": -1,
     "audience_score": 86,
     "genre": "Drama",
@@ -10694,7 +10694,7 @@
     "douban_id": "10484041",
     "douban_url": "https://movie.douban.com/subject/10484041/",
     "douban_score": 8.8,
-    "douban_vote_count": 217702,
+    "douban_vote_count": 218533,
     "douban_title": "横道世之介",
     "douban_genre": "剧情, 爱情",
     "douban_director": "冲田修一",
@@ -10722,16 +10722,16 @@
         "user": "荔枝超人"
       }
     ],
-    "douban_rank": 235,
+    "douban_rank": 234,
     "douban_countries": "日本",
     "douban_durations": "160分钟",
     "weighted_score": 87.1,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.399564"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.454705"
   },
   {
-    "id": 242,
+    "id": 243,
     "slug": "douban-6860160",
     "rt_url": "",
     "title": "Les Miserables",
@@ -10752,7 +10752,7 @@
     "douban_id": "6860160",
     "douban_url": "https://movie.douban.com/subject/6860160/",
     "douban_score": 8.7,
-    "douban_vote_count": 375376,
+    "douban_vote_count": 375966,
     "douban_title": "悲惨世界",
     "douban_genre": "剧情, 爱情, 歌舞",
     "douban_director": "汤姆·霍伯",
@@ -10780,13 +10780,13 @@
         "user": "那谁"
       }
     ],
-    "douban_rank": 242,
+    "douban_rank": 243,
     "douban_countries": "英国, 美国",
     "douban_durations": "157分钟",
     "weighted_score": 87.0,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.399710"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.455019"
   },
   {
     "id": 200,
@@ -10810,7 +10810,7 @@
     "douban_id": "3792799",
     "douban_url": "https://movie.douban.com/subject/3792799/",
     "douban_score": 8.7,
-    "douban_vote_count": 620384,
+    "douban_vote_count": 620757,
     "douban_title": "岁月神偷",
     "douban_genre": "剧情, 家庭",
     "douban_director": "罗启锐",
@@ -10843,8 +10843,8 @@
     "douban_durations": "117分钟, 120分钟(柏林电影节)",
     "weighted_score": 87.0,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.398818"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.453663"
   },
   {
     "id": 98,
@@ -10868,7 +10868,7 @@
     "douban_id": "1291992",
     "douban_url": "https://movie.douban.com/subject/1291992/",
     "douban_score": 9.0,
-    "douban_vote_count": 366991,
+    "douban_vote_count": 368049,
     "douban_title": "末路狂花",
     "douban_genre": "剧情, 喜剧, 犯罪",
     "douban_director": "雷德利·斯科特",
@@ -10901,11 +10901,11 @@
     "douban_durations": "130 分钟",
     "weighted_score": 86.7,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.396742"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.450661"
   },
   {
-    "id": 203,
+    "id": 201,
     "slug": "douban-1293964",
     "rt_url": "https://www.rottentomatoes.com/m/waterloo_bridge",
     "title": "Waterloo Bridge",
@@ -10926,7 +10926,7 @@
     "douban_id": "1293964",
     "douban_url": "https://movie.douban.com/subject/1293964/",
     "douban_score": 8.8,
-    "douban_vote_count": 317315,
+    "douban_vote_count": 317873,
     "douban_title": "魂断蓝桥",
     "douban_genre": "剧情, 爱情, 战争",
     "douban_director": "茂文·勒鲁瓦",
@@ -10954,16 +10954,16 @@
         "user": "Rivers"
       }
     ],
-    "douban_rank": 203,
+    "douban_rank": 201,
     "douban_countries": "美国",
     "douban_durations": "108分钟",
     "weighted_score": 86.5,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.398881"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.453691"
   },
   {
-    "id": 154,
+    "id": 157,
     "slug": "douban-2149806",
     "rt_url": "https://www.rottentomatoes.com/m/10010675-departures",
     "title": "Departures",
@@ -10984,7 +10984,7 @@
     "douban_id": "2149806",
     "douban_url": "https://movie.douban.com/subject/2149806/",
     "douban_score": 8.8,
-    "douban_vote_count": 753447,
+    "douban_vote_count": 754123,
     "douban_title": "入殓师",
     "douban_genre": "剧情",
     "douban_director": "泷田洋二郎",
@@ -11012,13 +11012,13 @@
         "user": "高玉宝"
       }
     ],
-    "douban_rank": 154,
+    "douban_rank": 157,
     "douban_countries": "日本",
     "douban_durations": "130分钟",
     "weighted_score": 86.5,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.397836"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.452408"
   },
   {
     "id": 63,
@@ -11042,7 +11042,7 @@
     "douban_id": "1306029",
     "douban_url": "https://movie.douban.com/subject/1306029/",
     "douban_score": 9.1,
-    "douban_vote_count": 865345,
+    "douban_vote_count": 866294,
     "douban_title": "美丽心灵",
     "douban_genre": "传记, 剧情",
     "douban_director": "朗·霍华德",
@@ -11075,11 +11075,11 @@
     "douban_durations": "135分钟",
     "weighted_score": 86.5,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.396065"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.449679"
   },
   {
-    "id": 249,
+    "id": 248,
     "slug": "douban-1299361",
     "rt_url": "https://www.rottentomatoes.com/m/way_home",
     "title": "The Way Home",
@@ -11100,7 +11100,7 @@
     "douban_id": "1299361",
     "douban_url": "https://movie.douban.com/subject/1299361/",
     "douban_score": 9.0,
-    "douban_vote_count": 100740,
+    "douban_vote_count": 100923,
     "douban_title": "爱·回家",
     "douban_genre": "剧情, 家庭",
     "douban_director": "李廷香",
@@ -11128,13 +11128,13 @@
         "user": "半截龙女"
       }
     ],
-    "douban_rank": 249,
+    "douban_rank": 248,
     "douban_countries": "韩国",
     "douban_durations": "87分钟",
     "weighted_score": 86.4,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.399858"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.455205"
   },
   {
     "id": 107,
@@ -11158,7 +11158,7 @@
     "douban_id": "1780330",
     "douban_url": "https://movie.douban.com/subject/1780330/",
     "douban_score": 8.9,
-    "douban_vote_count": 985498,
+    "douban_vote_count": 986702,
     "douban_title": "致命魔术",
     "douban_genre": "剧情, 科幻, 悬疑, 惊悚",
     "douban_director": "克里斯托弗·诺兰",
@@ -11191,8 +11191,8 @@
     "douban_durations": "130分钟",
     "weighted_score": 86.3,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.396920"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.450936"
   },
   {
     "id": 94,
@@ -11216,7 +11216,7 @@
     "douban_id": "27060077",
     "douban_url": "https://movie.douban.com/subject/27060077/",
     "douban_score": 8.9,
-    "douban_vote_count": 1929760,
+    "douban_vote_count": 1932540,
     "douban_title": "绿皮书",
     "douban_genre": "剧情, 喜剧, 传记, 音乐",
     "douban_director": "彼得·法雷里",
@@ -11249,11 +11249,11 @@
     "douban_durations": "130分钟",
     "weighted_score": 86.3,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.396664"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.450550"
   },
   {
-    "id": 188,
+    "id": 190,
     "slug": "douban-1300117",
     "rt_url": "https://www.rottentomatoes.com/m/gattaca",
     "title": "Gattaca",
@@ -11274,7 +11274,7 @@
     "douban_id": "1300117",
     "douban_url": "https://movie.douban.com/subject/1300117/",
     "douban_score": 8.8,
-    "douban_vote_count": 365114,
+    "douban_vote_count": 365879,
     "douban_title": "千钧一发",
     "douban_genre": "剧情, 科幻, 惊悚",
     "douban_director": "安德鲁·尼科尔",
@@ -11302,13 +11302,13 @@
         "user": "左胸上的吸盘"
       }
     ],
-    "douban_rank": 188,
+    "douban_rank": 190,
     "douban_countries": "美国",
     "douban_durations": "106分钟",
     "weighted_score": 86.2,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.398535"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.453366"
   },
   {
     "id": 184,
@@ -11332,7 +11332,7 @@
     "douban_id": "2063528",
     "douban_url": "https://movie.douban.com/subject/2063528/",
     "douban_score": 8.8,
-    "douban_vote_count": 210429,
+    "douban_vote_count": 210667,
     "douban_title": "盲山",
     "douban_genre": "剧情, 犯罪",
     "douban_director": "李杨",
@@ -11365,11 +11365,11 @@
     "douban_durations": "95分钟, 103分钟(DVD)",
     "weighted_score": 86.2,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.398458"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.453194"
   },
   {
-    "id": 150,
+    "id": 151,
     "slug": "douban-1418834",
     "rt_url": "https://www.rottentomatoes.com/m/brokeback_mountain",
     "title": "Brokeback Mountain",
@@ -11390,7 +11390,7 @@
     "douban_id": "1418834",
     "douban_url": "https://movie.douban.com/subject/1418834/",
     "douban_score": 8.8,
-    "douban_vote_count": 799565,
+    "douban_vote_count": 800723,
     "douban_title": "断背山",
     "douban_genre": "剧情, 爱情, 同性, 家庭",
     "douban_director": "李安",
@@ -11418,16 +11418,16 @@
         "user": "林小乔"
       }
     ],
-    "douban_rank": 150,
+    "douban_rank": 151,
     "douban_countries": "美国, 加拿大",
     "douban_durations": "134分钟",
     "weighted_score": 86.2,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.397760"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.452199"
   },
   {
-    "id": 153,
+    "id": 156,
     "slug": "douban-4268598",
     "rt_url": "https://www.rottentomatoes.com/m/confessions_2010",
     "title": "Confessions",
@@ -11448,7 +11448,7 @@
     "douban_id": "4268598",
     "douban_url": "https://movie.douban.com/subject/4268598/",
     "douban_score": 8.8,
-    "douban_vote_count": 758552,
+    "douban_vote_count": 759439,
     "douban_title": "告白",
     "douban_genre": "剧情, 悬疑",
     "douban_director": "中岛哲也",
@@ -11476,16 +11476,16 @@
         "user": "朝暮雪"
       }
     ],
-    "douban_rank": 153,
+    "douban_rank": 156,
     "douban_countries": "日本",
     "douban_durations": "106分钟",
     "weighted_score": 85.9,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.397818"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.452333"
   },
   {
-    "id": 66,
+    "id": 67,
     "slug": "douban-1293350",
     "rt_url": "https://www.rottentomatoes.com/m/lock_stock_and_two_smoking_barrels",
     "title": "Lock, Stock and Two Smoking Barrels",
@@ -11506,7 +11506,7 @@
     "douban_id": "1293350",
     "douban_url": "https://movie.douban.com/subject/1293350/",
     "douban_score": 9.1,
-    "douban_vote_count": 692143,
+    "douban_vote_count": 693152,
     "douban_title": "两杆大烟枪",
     "douban_genre": "剧情, 喜剧, 犯罪",
     "douban_director": "盖·里奇",
@@ -11534,13 +11534,13 @@
         "user": "唐小糖·"
       }
     ],
-    "douban_rank": 66,
+    "douban_rank": 67,
     "douban_countries": "英国",
     "douban_durations": "107分钟, 115分钟(导演剪辑版)",
     "weighted_score": 85.9,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.396121"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.449789"
   },
   {
     "id": 79,
@@ -11564,7 +11564,7 @@
     "douban_id": "1300992",
     "douban_url": "https://movie.douban.com/subject/1300992/",
     "douban_score": 9.1,
-    "douban_vote_count": 368436,
+    "douban_vote_count": 368878,
     "douban_title": "完美的世界",
     "douban_genre": "剧情, 犯罪",
     "douban_director": "克林特·伊斯特伍德",
@@ -11597,8 +11597,8 @@
     "douban_durations": "138分钟, 125分钟(德国电视版)",
     "weighted_score": 85.6,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.396377"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.450138"
   },
   {
     "id": 11,
@@ -11622,7 +11622,7 @@
     "douban_id": "1889243",
     "douban_url": "https://movie.douban.com/subject/1889243/",
     "douban_score": 9.4,
-    "douban_vote_count": 2240719,
+    "douban_vote_count": 2244721,
     "douban_title": "星际穿越",
     "douban_genre": "剧情, 科幻, 冒险",
     "douban_director": "克里斯托弗·诺兰",
@@ -11655,8 +11655,8 @@
     "douban_durations": "169分钟",
     "weighted_score": 85.6,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.395034"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.448144"
   },
   {
     "id": 163,
@@ -11680,7 +11680,7 @@
     "douban_id": "4917726",
     "douban_url": "https://movie.douban.com/subject/4917726/",
     "douban_score": 8.8,
-    "douban_vote_count": 649397,
+    "douban_vote_count": 650012,
     "douban_title": "阳光姐妹淘",
     "douban_genre": "剧情, 喜剧",
     "douban_director": "姜炯哲",
@@ -11713,8 +11713,8 @@
     "douban_durations": "124分钟, 135分钟(导演剪辑版)",
     "weighted_score": 85.4,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.398012"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.452580"
   },
   {
     "id": 4,
@@ -11738,7 +11738,7 @@
     "douban_id": "1292722",
     "douban_url": "https://movie.douban.com/subject/1292722/",
     "douban_score": 9.5,
-    "douban_vote_count": 2543738,
+    "douban_vote_count": 2546987,
     "douban_title": "泰坦尼克号",
     "douban_genre": "剧情, 爱情, 灾难",
     "douban_director": "詹姆斯·卡梅隆",
@@ -11771,11 +11771,11 @@
     "douban_durations": "194分钟, 227分钟(白星版)",
     "weighted_score": 85.1,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.394875"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.447930"
   },
   {
-    "id": 23,
+    "id": 24,
     "slug": "douban-1291549",
     "rt_url": "https://www.rottentomatoes.com/m/chorus_les_choristes",
     "title": "The Chorus",
@@ -11796,7 +11796,7 @@
     "douban_id": "1291549",
     "douban_url": "https://movie.douban.com/subject/1291549/",
     "douban_score": 9.3,
-    "douban_vote_count": 1498106,
+    "douban_vote_count": 1499890,
     "douban_title": "放牛班的春天",
     "douban_genre": "剧情, 音乐",
     "douban_director": "克里斯托夫·巴哈蒂",
@@ -11824,16 +11824,16 @@
         "user": "沈书君"
       }
     ],
-    "douban_rank": 23,
+    "douban_rank": 24,
     "douban_countries": "法国, 瑞士, 德国",
     "douban_durations": "97分钟",
     "weighted_score": 84.9,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.395280"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.448519"
   },
   {
-    "id": 227,
+    "id": 226,
     "slug": "douban-3792848",
     "rt_url": "https://www.rottentomatoes.com/m/the_help",
     "title": "The Help",
@@ -11854,7 +11854,7 @@
     "douban_id": "3792848",
     "douban_url": "https://movie.douban.com/subject/3792848/",
     "douban_score": 8.9,
-    "douban_vote_count": 154448,
+    "douban_vote_count": 154737,
     "douban_title": "相助",
     "douban_genre": "剧情",
     "douban_director": "泰特·泰勒",
@@ -11882,13 +11882,13 @@
         "user": "Zia"
       }
     ],
-    "douban_rank": 227,
+    "douban_rank": 226,
     "douban_countries": "美国, 印度, 阿联酋",
     "douban_durations": "146分钟",
     "weighted_score": 84.8,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.399400"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.454446"
   },
   {
     "id": 164,
@@ -11912,7 +11912,7 @@
     "douban_id": "1291545",
     "douban_url": "https://movie.douban.com/subject/1291545/",
     "douban_score": 8.8,
-    "douban_vote_count": 638421,
+    "douban_vote_count": 639178,
     "douban_title": "大鱼",
     "douban_genre": "剧情, 爱情, 奇幻, 冒险",
     "douban_director": "蒂姆·波顿",
@@ -11945,8 +11945,8 @@
     "douban_durations": "125分钟",
     "weighted_score": 84.7,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.398030"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.452608"
   },
   {
     "id": 123,
@@ -11970,7 +11970,7 @@
     "douban_id": "1294639",
     "douban_url": "https://movie.douban.com/subject/1294639/",
     "douban_score": 8.9,
-    "douban_vote_count": 614737,
+    "douban_vote_count": 615233,
     "douban_title": "勇敢的心",
     "douban_genre": "动作, 传记, 剧情, 历史, 战争",
     "douban_director": "梅尔·吉布森",
@@ -12003,8 +12003,8 @@
     "douban_durations": "178分钟",
     "weighted_score": 83.3,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.397231"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.451394"
   },
   {
     "id": 14,
@@ -12028,7 +12028,7 @@
     "douban_id": "3011091",
     "douban_url": "https://movie.douban.com/subject/3011091/",
     "douban_score": 9.4,
-    "douban_vote_count": 1565199,
+    "douban_vote_count": 1566744,
     "douban_title": "忠犬八公的故事",
     "douban_genre": "剧情",
     "douban_director": "拉斯·霍尔斯道姆",
@@ -12061,8 +12061,8 @@
     "douban_durations": "93分钟",
     "weighted_score": 83.2,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.395097"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.448232"
   },
   {
     "id": 198,
@@ -12086,7 +12086,7 @@
     "douban_id": "25917973",
     "douban_url": "https://movie.douban.com/subject/25917973/",
     "douban_score": 8.7,
-    "douban_vote_count": 634939,
+    "douban_vote_count": 635927,
     "douban_title": "心迷宫",
     "douban_genre": "剧情, 犯罪, 悬疑",
     "douban_director": "忻钰坤",
@@ -12119,8 +12119,8 @@
     "douban_durations": "110分钟(中国大陆), 119分钟(威尼斯电影节)",
     "weighted_score": 83.1,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.398772"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.453608"
   },
   {
     "id": 54,
@@ -12144,7 +12144,7 @@
     "douban_id": "1849031",
     "douban_url": "https://movie.douban.com/subject/1849031/",
     "douban_score": 9.1,
-    "douban_vote_count": 1713939,
+    "douban_vote_count": 1715674,
     "douban_title": "当幸福来敲门",
     "douban_genre": "剧情, 传记, 家庭",
     "douban_director": "加布里埃莱·穆奇诺",
@@ -12177,8 +12177,8 @@
     "douban_durations": "117分钟",
     "weighted_score": 82.6,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.395901"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.449424"
   },
   {
     "id": 197,
@@ -12202,7 +12202,7 @@
     "douban_id": "27119724",
     "douban_url": "https://movie.douban.com/subject/27119724/",
     "douban_score": 8.7,
-    "douban_vote_count": 1143704,
+    "douban_vote_count": 1145018,
     "douban_title": "小丑",
     "douban_genre": "剧情, 犯罪, 惊悚",
     "douban_director": "托德·菲利普斯",
@@ -12235,11 +12235,11 @@
     "douban_durations": "122分钟, 118分钟(威尼斯电影节)",
     "weighted_score": 81.9,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.398746"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.453575"
   },
   {
-    "id": 190,
+    "id": 191,
     "slug": "douban-1828115",
     "rt_url": "https://www.rottentomatoes.com/m/lust_caution",
     "title": "Lust, Caution",
@@ -12260,7 +12260,7 @@
     "douban_id": "1828115",
     "douban_url": "https://movie.douban.com/subject/1828115/",
     "douban_score": 8.7,
-    "douban_vote_count": 987590,
+    "douban_vote_count": 989303,
     "douban_title": "色，戒",
     "douban_genre": "剧情, 爱情, 情色",
     "douban_director": "李安",
@@ -12288,13 +12288,13 @@
         "user": "影志"
       }
     ],
-    "douban_rank": 190,
+    "douban_rank": 191,
     "douban_countries": "中国台湾, 中国大陆, 美国, 中国香港",
     "douban_durations": "158分钟, 145分钟(中国大陆)",
     "weighted_score": 81.9,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.398577"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.453406"
   },
   {
     "id": 20,
@@ -12318,7 +12318,7 @@
     "douban_id": "1292001",
     "douban_url": "https://movie.douban.com/subject/1292001/",
     "douban_score": 9.3,
-    "douban_vote_count": 1911564,
+    "douban_vote_count": 1916212,
     "douban_title": "海上钢琴师",
     "douban_genre": "剧情, 音乐",
     "douban_director": "朱塞佩·托纳多雷",
@@ -12351,8 +12351,8 @@
     "douban_durations": "120分钟(国际版), 170分钟(加长版), 126分钟",
     "weighted_score": 81.6,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.395219"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.448404"
   },
   {
     "id": 216,
@@ -12376,7 +12376,7 @@
     "douban_id": "21360417",
     "douban_url": "https://movie.douban.com/subject/21360417/",
     "douban_score": 8.7,
-    "douban_vote_count": 742547,
+    "douban_vote_count": 743334,
     "douban_title": "恐怖直播",
     "douban_genre": "剧情, 犯罪, 悬疑",
     "douban_director": "金秉祐",
@@ -12409,8 +12409,8 @@
     "douban_durations": "97分钟",
     "weighted_score": 81.4,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.399157"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.454138"
   },
   {
     "id": 182,
@@ -12434,7 +12434,7 @@
     "douban_id": "3726072",
     "douban_url": "https://movie.douban.com/subject/3726072/",
     "douban_score": 8.8,
-    "douban_vote_count": 228198,
+    "douban_vote_count": 228401,
     "douban_title": "东邪西毒：终极版",
     "douban_genre": "剧情, 动作, 爱情",
     "douban_director": "王家卫",
@@ -12467,11 +12467,11 @@
     "douban_durations": "93分钟",
     "weighted_score": 81.4,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.398417"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.453137"
   },
   {
-    "id": 143,
+    "id": 144,
     "slug": "douban-1307106",
     "rt_url": "https://www.rottentomatoes.com/m/infernal_affairs_2",
     "title": "Infernal Affairs II",
@@ -12492,7 +12492,7 @@
     "douban_id": "1307106",
     "douban_url": "https://movie.douban.com/subject/1307106/",
     "douban_score": 8.8,
-    "douban_vote_count": 584429,
+    "douban_vote_count": 585302,
     "douban_title": "无间道2",
     "douban_genre": "剧情, 犯罪, 惊悚",
     "douban_director": "刘伟强, 麦兆辉",
@@ -12520,13 +12520,13 @@
         "user": "redmayne"
       }
     ],
-    "douban_rank": 143,
+    "douban_rank": 144,
     "douban_countries": "中国香港",
     "douban_durations": "119分钟, 110 分钟(德国电视版)",
     "weighted_score": 81.4,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.397632"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.452007"
   },
   {
     "id": 140,
@@ -12550,7 +12550,7 @@
     "douban_id": "26580232",
     "douban_url": "https://movie.douban.com/subject/26580232/",
     "douban_score": 8.8,
-    "douban_vote_count": 1466502,
+    "douban_vote_count": 1468091,
     "douban_title": "看不见的客人",
     "douban_genre": "剧情, 犯罪, 悬疑, 惊悚",
     "douban_director": "奥里奥尔·保罗",
@@ -12583,8 +12583,8 @@
     "douban_durations": "106分钟",
     "weighted_score": 81.4,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.397577"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.451894"
   },
   {
     "id": 81,
@@ -12608,7 +12608,7 @@
     "douban_id": "1485260",
     "douban_url": "https://movie.douban.com/subject/1485260/",
     "douban_score": 9.0,
-    "douban_vote_count": 1124199,
+    "douban_vote_count": 1125552,
     "douban_title": "本杰明·巴顿奇事",
     "douban_genre": "剧情, 爱情, 奇幻",
     "douban_director": "大卫·芬奇",
@@ -12641,8 +12641,8 @@
     "douban_durations": "166分钟",
     "weighted_score": 81.3,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.396414"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.450193"
   },
   {
     "id": 47,
@@ -12666,7 +12666,7 @@
     "douban_id": "3008247",
     "douban_url": "https://movie.douban.com/subject/3008247/",
     "douban_score": 9.2,
-    "douban_vote_count": 653326,
+    "douban_vote_count": 654086,
     "douban_title": "穿条纹睡衣的男孩",
     "douban_genre": "剧情, 战争",
     "douban_director": "马克·赫尔曼",
@@ -12699,8 +12699,8 @@
     "douban_durations": "94分钟",
     "weighted_score": 81.2,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.395774"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.449226"
   },
   {
     "id": 250,
@@ -12724,7 +12724,7 @@
     "douban_id": "1292328",
     "douban_url": "https://movie.douban.com/subject/1292328/",
     "douban_score": 8.6,
-    "douban_vote_count": 646684,
+    "douban_vote_count": 647323,
     "douban_title": "东邪西毒",
     "douban_genre": "剧情, 动作, 爱情, 武侠, 古装",
     "douban_director": "王家卫",
@@ -12757,8 +12757,8 @@
     "douban_durations": "98分钟",
     "weighted_score": 80.9,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.399874"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.455272"
   },
   {
     "id": 46,
@@ -12782,7 +12782,7 @@
     "douban_id": "21937445",
     "douban_url": "https://movie.douban.com/subject/21937445/",
     "douban_score": 9.2,
-    "douban_vote_count": 667028,
+    "douban_vote_count": 668039,
     "douban_title": "辩护人",
     "douban_genre": "剧情",
     "douban_director": "杨宇硕",
@@ -12815,8 +12815,8 @@
     "douban_durations": "127分钟",
     "weighted_score": 80.9,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.395756"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.449198"
   },
   {
     "id": 214,
@@ -12840,7 +12840,7 @@
     "douban_id": "1968790",
     "douban_url": "https://movie.douban.com/subject/1968790/",
     "douban_score": 9.1,
-    "douban_vote_count": 97224,
+    "douban_vote_count": 97376,
     "douban_title": "福音战士新剧场版：序",
     "douban_genre": "剧情, 科幻, 动画",
     "douban_director": "庵野秀明, 摩砂雪, 鹤卷和哉",
@@ -12873,11 +12873,11 @@
     "douban_durations": "98分钟(ver.1.0), 101分钟(ver.1.11)",
     "weighted_score": 80.8,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.399116"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.454084"
   },
   {
-    "id": 234,
+    "id": 235,
     "slug": "douban-1428175",
     "rt_url": "https://www.rottentomatoes.com/m/blood_diamond",
     "title": "Blood Diamond",
@@ -12898,7 +12898,7 @@
     "douban_id": "1428175",
     "douban_url": "https://movie.douban.com/subject/1428175/",
     "douban_score": 8.7,
-    "douban_vote_count": 430676,
+    "douban_vote_count": 431141,
     "douban_title": "血钻",
     "douban_genre": "剧情, 惊悚, 冒险",
     "douban_director": "爱德华·兹威克",
@@ -12926,13 +12926,13 @@
         "user": "白一刀"
       }
     ],
-    "douban_rank": 234,
+    "douban_rank": 235,
     "douban_countries": "美国, 德国, 英国",
     "douban_durations": "143分钟",
     "weighted_score": 80.7,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.399544"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.454737"
   },
   {
     "id": 126,
@@ -12956,7 +12956,7 @@
     "douban_id": "10437779",
     "douban_url": "https://movie.douban.com/subject/10437779/",
     "douban_score": 8.9,
-    "douban_vote_count": 544366,
+    "douban_vote_count": 545466,
     "douban_title": "新世界",
     "douban_genre": "剧情, 犯罪",
     "douban_director": "朴勋政",
@@ -12989,8 +12989,8 @@
     "douban_durations": "135分钟",
     "weighted_score": 80.6,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.397288"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.451483"
   },
   {
     "id": 134,
@@ -13014,7 +13014,7 @@
     "douban_id": "1302425",
     "douban_url": "https://movie.douban.com/subject/1302425/",
     "douban_score": 8.8,
-    "douban_vote_count": 1120840,
+    "douban_vote_count": 1122125,
     "douban_title": "喜剧之王",
     "douban_genre": "喜剧, 剧情, 爱情",
     "douban_director": "周星驰, 李力持",
@@ -13047,8 +13047,8 @@
     "douban_durations": "89分钟",
     "weighted_score": 80.3,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.397459"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.451708"
   },
   {
     "id": 116,
@@ -13072,7 +13072,7 @@
     "douban_id": "1293359",
     "douban_url": "https://movie.douban.com/subject/1293359/",
     "douban_score": 8.9,
-    "douban_vote_count": 688100,
+    "douban_vote_count": 688895,
     "douban_title": "菊次郎的夏天",
     "douban_genre": "剧情, 喜剧",
     "douban_director": "北野武",
@@ -13105,11 +13105,11 @@
     "douban_durations": "121分钟",
     "weighted_score": 80.3,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.397097"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.451198"
   },
   {
-    "id": 185,
+    "id": 186,
     "slug": "douban-3993559",
     "rt_url": "https://www.rottentomatoes.com/m/warriors_of_the_rainbow_seediq_bale",
     "title": "Warriors of the Rainbow: Seediq Bale",
@@ -13130,7 +13130,7 @@
     "douban_id": "3993559",
     "douban_url": "https://movie.douban.com/subject/3993559/",
     "douban_score": 8.8,
-    "douban_vote_count": 207667,
+    "douban_vote_count": 207926,
     "douban_title": "赛德克·巴莱",
     "douban_genre": "剧情, 历史, 战争",
     "douban_director": "魏德圣",
@@ -13158,16 +13158,16 @@
         "user": "mr豪"
       }
     ],
-    "douban_rank": 185,
+    "douban_rank": 186,
     "douban_countries": "中国台湾",
     "douban_durations": "153分钟(中国大陆/国际版)",
     "weighted_score": 80.2,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.398476"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.453249"
   },
   {
-    "id": 246,
+    "id": 247,
     "slug": "douban-25787888",
     "rt_url": "https://www.rottentomatoes.com/m/the_hateful_eight",
     "title": "The Hateful Eight",
@@ -13188,7 +13188,7 @@
     "douban_id": "25787888",
     "douban_url": "https://movie.douban.com/subject/25787888/",
     "douban_score": 8.7,
-    "douban_vote_count": 332383,
+    "douban_vote_count": 333119,
     "douban_title": "八恶人",
     "douban_genre": "剧情, 犯罪, 西部",
     "douban_director": "昆汀·塔伦蒂诺",
@@ -13216,13 +13216,13 @@
         "user": "亵渎电影"
       }
     ],
-    "douban_rank": 246,
+    "douban_rank": 247,
     "douban_countries": "美国",
     "douban_durations": "168分钟(数字版), 182分钟(胶片版), 210分钟(加长版)",
     "weighted_score": 80.1,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.399791"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.455171"
   },
   {
     "id": 244,
@@ -13246,7 +13246,7 @@
     "douban_id": "3552028",
     "douban_url": "https://movie.douban.com/subject/3552028/",
     "douban_score": 8.7,
-    "douban_vote_count": 357360,
+    "douban_vote_count": 357596,
     "douban_title": "弱点",
     "douban_genre": "剧情, 家庭, 传记, 运动",
     "douban_director": "约翰·李·汉考克",
@@ -13279,11 +13279,11 @@
     "douban_durations": "129分钟",
     "weighted_score": 80.1,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.399754"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.455054"
   },
   {
-    "id": 74,
+    "id": 75,
     "slug": "douban-3742360",
     "rt_url": "https://www.rottentomatoes.com/m/let_the_bullets_fly",
     "title": "Let the Bullets Fly",
@@ -13300,11 +13300,11 @@
     "synopsis": "A hoodlum (Chow Yun-Fat) feels threatened by his town's new governor (Wen Jiang), who is really a bandit in disguise.",
     "release_date": "2010-12-20",
     "runtime": "132 minutes",
-    "poster_url": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8935159_p_v10_aa.jpg",
+    "poster_url": "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p8935159_p_v11_aa.jpg",
     "douban_id": "3742360",
     "douban_url": "https://movie.douban.com/subject/3742360/",
     "douban_score": 9.0,
-    "douban_vote_count": 1951128,
+    "douban_vote_count": 1953323,
     "douban_title": "让子弹飞",
     "douban_genre": "剧情, 喜剧, 动作, 西部",
     "douban_director": "姜文",
@@ -13332,13 +13332,13 @@
         "user": "弗朗索瓦张。"
       }
     ],
-    "douban_rank": 74,
+    "douban_rank": 75,
     "douban_countries": "中国大陆, 中国香港",
     "douban_durations": "132分钟",
     "weighted_score": 80.1,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.396269"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.450028"
   },
   {
     "id": 238,
@@ -13362,7 +13362,7 @@
     "douban_id": "26703158",
     "douban_url": "https://movie.douban.com/subject/26703158/",
     "douban_score": 8.9,
-    "douban_vote_count": 143303,
+    "douban_vote_count": 143618,
     "douban_title": "斯隆女士",
     "douban_genre": "剧情, 悬疑",
     "douban_director": "约翰·马登",
@@ -13395,11 +13395,11 @@
     "douban_durations": "132分钟",
     "weighted_score": 80.0,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.399631"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.454849"
   },
   {
-    "id": 243,
+    "id": 242,
     "slug": "douban-1291566",
     "rt_url": "https://www.rottentomatoes.com/m/ghost_in_the_shell_2_innocence",
     "title": "Ghost in the Shell 2: Innocence",
@@ -13420,7 +13420,7 @@
     "douban_id": "1291566",
     "douban_url": "https://movie.douban.com/subject/1291566/",
     "douban_score": 9.1,
-    "douban_vote_count": 85050,
+    "douban_vote_count": 85189,
     "douban_title": "攻壳机动队2：无罪",
     "douban_genre": "剧情, 科幻, 动画",
     "douban_director": "押井守",
@@ -13448,16 +13448,16 @@
         "user": "UrthónaD'Mors"
       }
     ],
-    "douban_rank": 243,
+    "douban_rank": 242,
     "douban_countries": "日本",
     "douban_durations": "100分钟",
     "weighted_score": 79.9,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.399730"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.454988"
   },
   {
-    "id": 174,
+    "id": 175,
     "slug": "douban-1300741",
     "rt_url": "https://www.rottentomatoes.com/m/the_mission_2000",
     "title": "The Mission",
@@ -13478,7 +13478,7 @@
     "douban_id": "1300741",
     "douban_url": "https://movie.douban.com/subject/1300741/",
     "douban_score": 8.8,
-    "douban_vote_count": 272856,
+    "douban_vote_count": 273346,
     "douban_title": "枪火",
     "douban_genre": "剧情, 动作, 犯罪",
     "douban_director": "杜琪峰",
@@ -13506,16 +13506,16 @@
         "user": "战国客"
       }
     ],
-    "douban_rank": 174,
+    "douban_rank": 175,
     "douban_countries": "中国香港",
     "douban_durations": "84分钟",
     "weighted_score": 79.9,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.398244"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.452938"
   },
   {
-    "id": 248,
+    "id": 249,
     "slug": "douban-1295865",
     "rt_url": "https://www.rottentomatoes.com/m/legends_of_the_fall",
     "title": "Legends of the Fall",
@@ -13536,7 +13536,7 @@
     "douban_id": "1295865",
     "douban_url": "https://movie.douban.com/subject/1295865/",
     "douban_score": 8.7,
-    "douban_vote_count": 325630,
+    "douban_vote_count": 326020,
     "douban_title": "燃情岁月",
     "douban_genre": "剧情, 爱情, 战争, 西部",
     "douban_director": "爱德华·兹威克",
@@ -13564,13 +13564,13 @@
         "user": "D I D A"
       }
     ],
-    "douban_rank": 248,
+    "douban_rank": 249,
     "douban_countries": "美国",
     "douban_durations": "133分钟",
     "weighted_score": 79.5,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.399835"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.455238"
   },
   {
     "id": 102,
@@ -13594,7 +13594,7 @@
     "douban_id": "2334904",
     "douban_url": "https://movie.douban.com/subject/2334904/",
     "douban_score": 8.9,
-    "douban_vote_count": 1137082,
+    "douban_vote_count": 1138610,
     "douban_title": "禁闭岛",
     "douban_genre": "剧情, 悬疑, 惊悚",
     "douban_director": "马丁·斯科塞斯",
@@ -13627,8 +13627,8 @@
     "douban_durations": "138分钟",
     "weighted_score": 79.4,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.396819"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.450771"
   },
   {
     "id": 76,
@@ -13652,7 +13652,7 @@
     "douban_id": "5294851",
     "douban_url": "https://movie.douban.com/subject/5294851/",
     "douban_score": 9.4,
-    "douban_vote_count": 112552,
+    "douban_vote_count": 113024,
     "douban_title": "控方证人",
     "douban_genre": "剧情, 犯罪, 悬疑",
     "douban_director": "艾伦·吉布森",
@@ -13685,8 +13685,8 @@
     "douban_durations": "97分钟",
     "weighted_score": 79.4,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.396305"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.450054"
   },
   {
     "id": 236,
@@ -13710,7 +13710,7 @@
     "douban_id": "1419936",
     "douban_url": "https://movie.douban.com/subject/1419936/",
     "douban_score": 8.7,
-    "douban_vote_count": 425106,
+    "douban_vote_count": 425773,
     "douban_title": "战争之王",
     "douban_genre": "剧情, 犯罪",
     "douban_director": "安德鲁·尼科尔",
@@ -13743,8 +13743,8 @@
     "douban_durations": "122 分钟",
     "weighted_score": 78.9,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.399584"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.454768"
   },
   {
     "id": 240,
@@ -13768,7 +13768,7 @@
     "douban_id": "25821498",
     "douban_url": "https://movie.douban.com/subject/25821498/",
     "douban_score": 9.1,
-    "douban_vote_count": 86050,
+    "douban_vote_count": 86422,
     "douban_title": "妇女参政论者",
     "douban_genre": "剧情, 传记, 历史",
     "douban_director": "莎拉·加芙隆",
@@ -13801,8 +13801,8 @@
     "douban_durations": "106分钟",
     "weighted_score": 78.4,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.399671"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.454917"
   },
   {
     "id": 109,
@@ -13826,7 +13826,7 @@
     "douban_id": "1297192",
     "douban_url": "https://movie.douban.com/subject/1297192/",
     "douban_score": 8.9,
-    "douban_vote_count": 974424,
+    "douban_vote_count": 976003,
     "douban_title": "致命ID",
     "douban_genre": "剧情, 悬疑, 惊悚",
     "douban_director": "詹姆斯·曼高德",
@@ -13859,8 +13859,8 @@
     "douban_durations": "90分钟",
     "weighted_score": 77.3,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.396958"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.450999"
   },
   {
     "id": 225,
@@ -13884,7 +13884,7 @@
     "douban_id": "1302827",
     "douban_url": "https://movie.douban.com/subject/1302827/",
     "douban_score": 8.7,
-    "douban_vote_count": 516259,
+    "douban_vote_count": 517014,
     "douban_title": "人工智能",
     "douban_genre": "剧情, 科幻",
     "douban_director": "史蒂文·斯皮尔伯格",
@@ -13917,8 +13917,8 @@
     "douban_durations": "146分钟",
     "weighted_score": 76.8,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.399358"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.454412"
   },
   {
     "id": 92,
@@ -13942,7 +13942,7 @@
     "douban_id": "1294240",
     "douban_url": "https://movie.douban.com/subject/1294240/",
     "douban_score": 9.0,
-    "douban_vote_count": 444522,
+    "douban_vote_count": 445369,
     "douban_title": "教父3",
     "douban_genre": "剧情, 犯罪",
     "douban_director": "弗朗西斯·福特·科波拉",
@@ -13975,8 +13975,8 @@
     "douban_durations": "162分钟, 170分钟, 157分钟(导演剪辑版)",
     "weighted_score": 76.8,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.396627"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.450495"
   },
   {
     "id": 103,
@@ -14000,7 +14000,7 @@
     "douban_id": "1292402",
     "douban_url": "https://movie.douban.com/subject/1292402/",
     "douban_score": 8.9,
-    "douban_vote_count": 1110263,
+    "douban_vote_count": 1111310,
     "douban_title": "西西里的美丽传说",
     "douban_genre": "剧情, 战争, 情色",
     "douban_director": "朱塞佩·托纳多雷",
@@ -14033,11 +14033,11 @@
     "douban_durations": "108分钟",
     "weighted_score": 76.4,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.396837"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.450800"
   },
   {
-    "id": 52,
+    "id": 53,
     "slug": "douban-3319755",
     "rt_url": "https://www.rottentomatoes.com/m/flipped",
     "title": "Flipped",
@@ -14058,7 +14058,7 @@
     "douban_id": "3319755",
     "douban_url": "https://movie.douban.com/subject/3319755/",
     "douban_score": 9.1,
-    "douban_vote_count": 2083908,
+    "douban_vote_count": 2086465,
     "douban_title": "怦然心动",
     "douban_genre": "剧情, 喜剧, 爱情",
     "douban_director": "罗伯·莱纳",
@@ -14086,13 +14086,13 @@
         "user": "图灵莉莎"
       }
     ],
-    "douban_rank": 52,
+    "douban_rank": 53,
     "douban_countries": "美国",
     "douban_durations": "90分钟",
     "weighted_score": 76.0,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.395863"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.449395"
   },
   {
     "id": 86,
@@ -14116,7 +14116,7 @@
     "douban_id": "5322596",
     "douban_url": "https://movie.douban.com/subject/5322596/",
     "douban_score": 9.0,
-    "douban_vote_count": 740276,
+    "douban_vote_count": 741512,
     "douban_title": "超脱",
     "douban_genre": "剧情",
     "douban_director": "托尼·凯耶",
@@ -14149,8 +14149,8 @@
     "douban_durations": "98分钟",
     "weighted_score": 75.9,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.396515"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.450330"
   },
   {
     "id": 162,
@@ -14174,7 +14174,7 @@
     "douban_id": "1292274",
     "douban_url": "https://movie.douban.com/subject/1292274/",
     "douban_score": 8.8,
-    "douban_vote_count": 655976,
+    "douban_vote_count": 656724,
     "douban_title": "幸福终点站",
     "douban_genre": "喜剧, 剧情, 爱情",
     "douban_director": "史蒂文·斯皮尔伯格",
@@ -14207,8 +14207,8 @@
     "douban_durations": "128分钟",
     "weighted_score": 75.7,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.397994"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.452552"
   },
   {
     "id": 97,
@@ -14232,7 +14232,7 @@
     "douban_id": "1306861",
     "douban_url": "https://movie.douban.com/subject/1306861/",
     "douban_score": 9.0,
-    "douban_vote_count": 386056,
+    "douban_vote_count": 386719,
     "douban_title": "我是山姆",
     "douban_genre": "剧情, 家庭",
     "douban_director": "杰茜·尼尔森",
@@ -14265,8 +14265,8 @@
     "douban_durations": "132 分钟",
     "weighted_score": 72.6,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.396722"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.450633"
   },
   {
     "id": 105,
@@ -14290,7 +14290,7 @@
     "douban_id": "1292343",
     "douban_url": "https://movie.douban.com/subject/1292343/",
     "douban_score": 8.9,
-    "douban_vote_count": 1090242,
+    "douban_vote_count": 1091549,
     "douban_title": "蝴蝶效应",
     "douban_genre": "剧情, 悬疑, 科幻, 惊悚",
     "douban_director": "埃里克·布雷斯, J·麦基·格鲁伯",
@@ -14323,8 +14323,8 @@
     "douban_durations": "113分钟, 120分钟(导演剪辑版)",
     "weighted_score": 70.4,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.396882"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.450880"
   },
   {
     "id": 221,
@@ -14348,7 +14348,7 @@
     "douban_id": "1867345",
     "douban_url": "https://movie.douban.com/subject/1867345/",
     "douban_score": 8.7,
-    "douban_vote_count": 555533,
+    "douban_vote_count": 556393,
     "douban_title": "遗愿清单",
     "douban_genre": "冒险, 喜剧, 剧情",
     "douban_director": "罗伯·莱纳",
@@ -14381,8 +14381,8 @@
     "douban_durations": "97 分钟",
     "weighted_score": 69.9,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.399262"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.454286"
   },
   {
     "id": 145,
@@ -14406,7 +14406,7 @@
     "douban_id": "1295409",
     "douban_url": "https://movie.douban.com/subject/1295409/",
     "douban_score": 8.8,
-    "douban_vote_count": 499006,
+    "douban_vote_count": 499566,
     "douban_title": "纵横四海",
     "douban_genre": "剧情, 喜剧, 动作, 犯罪",
     "douban_director": "吴宇森",
@@ -14439,7 +14439,7 @@
     "douban_durations": "109分钟",
     "weighted_score": 68.2,
     "category": "豆瓣Top250",
-    "created_at": "2026-11-16 12:46:35",
-    "updated_at": "2026-11-16T12:46:35.397668"
+    "created_at": "2026-12-01 22:38:50",
+    "updated_at": "2026-12-01T22:38:50.452033"
   }
 ]
